@@ -33,6 +33,7 @@ export const legalContent: Record<LegalPageKind, Record<Locale, LegalPageContent
           heading: "Local document generation",
           body: [
             "Generated documents are created locally in your browser from built-in templates.",
+            "Calculator inputs and results are processed locally in your browser, are not transmitted to ApplyKit by the calculator, and are not retained as calculation history.",
             "ApplyKit does not store generated text, form input, document history, or private job application content in a document database."
           ]
         },
@@ -90,6 +91,7 @@ export const legalContent: Record<LegalPageKind, Record<Locale, LegalPageContent
           heading: "Generación local de documentos",
           body: [
             "Los documentos se generan localmente en tu navegador usando plantillas internas.",
+            "Los datos y resultados de las calculadoras se procesan localmente en tu navegador, no se envían a ApplyKit mediante la calculadora ni se conservan como historial de cálculos.",
             "ApplyKit no almacena textos generados, datos de formularios, historial de documentos ni contenido privado de postulaciones en una base de datos de documentos."
           ]
         },

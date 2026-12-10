@@ -80,6 +80,7 @@ export default async function HomePage({ params }: HomePageProps) {
               <ButtonLink href={getToolsPath(activeLocale)} className="w-full sm:w-auto">
                 {dictionary.home.primaryCta}
               </ButtonLink>
+              <a href={activeLocale === "es" ? "/es/calculadoras/" : "/en/calculators/"} className="inline-flex min-h-11 items-center justify-center rounded-full border border-blue-200 bg-blue-50 px-5 py-3 text-sm font-semibold text-blue-800 hover:bg-blue-100">{activeLocale === "es" ? "92 calculadoras laborales" : "92 career calculators"}</a>
               <a
                 href="#how-it-works"
                 className="inline-flex min-h-11 w-full items-center justify-center rounded-full border border-[color:var(--border)] bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition hover:bg-[color:var(--brand-soft)] hover:text-slate-950 sm:w-auto"

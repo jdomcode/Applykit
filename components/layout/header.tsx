@@ -23,6 +23,7 @@ export function Header({ locale }: Readonly<{ locale: Locale }>) {
   const primaryLinks = (
     <>
       <NavLink href={getToolsPath(locale)}>{dictionary.nav.tools}</NavLink>
+      <a href={locale === "es" ? "/es/calculadoras/" : "/en/calculators/"} className="rounded-full px-3 py-2 text-sm font-medium text-slate-700 hover:bg-[color:var(--brand-soft)]">{locale === "es" ? "Calculadoras" : "Calculators"}</a>
       <NavLink href={getAboutPath(locale)}>{locale === "es" ? "Sobre nosotros" : "About"}</NavLink>
     </>
   );

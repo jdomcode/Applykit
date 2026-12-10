@@ -48,7 +48,8 @@ export const infoContent: Record<InfoPageKind, Record<Locale, InfoPageContent>> 
           heading: "Current scope",
           body: [
             "ApplyKit currently uses dynamic templates instead of external AI. This keeps the product fast, predictable, and low-cost while the core idea is validated.",
-            "ApplyKit includes public tools, local generation, editable results, SEO pages, and a deployment flow prepared for static hosting."
+            "ApplyKit includes public tools, local generation, editable results, SEO pages, and a deployment flow prepared for static hosting.",
+            "The career calculator catalog covers salary, job offers, work schedules, freelance pricing, job search, professional training and transition budgets. Calculations use stated assumptions and run locally; they are not official payroll, tax, legal or financial determinations."
           ]
         }
       ],
@@ -85,7 +86,8 @@ export const infoContent: Record<InfoPageKind, Record<Locale, InfoPageContent>> 
           heading: "Alcance actual",
           body: [
             "ApplyKit actualmente usa plantillas dinámicas en lugar de IA externa. Esto mantiene el producto rápido, predecible y de bajo costo mientras se valida la idea principal.",
-            "ApplyKit incluye herramientas públicas, generación local, resultados editables, páginas SEO y un flujo preparado para hosting estático."
+            "ApplyKit incluye herramientas públicas, generación local, resultados editables, páginas SEO y un flujo preparado para hosting estático.",
+            "El catálogo de calculadoras laborales cubre salarios, ofertas, jornadas, tarifas freelance, búsqueda de empleo, formación y presupuestos de transición. Los cálculos se ejecutan localmente con supuestos explícitos; no son determinaciones oficiales de nómina, fiscales, legales o financieras."
           ]
         }
       ],

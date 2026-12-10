@@ -4,15 +4,17 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && node calculators/build.mjs",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "check": "npm run typecheck && npm run build",
+    "check": "npm run typecheck && npm run test:calculators && npm run build && npm run validate:calculators",
     "lint": "npm run typecheck",
     "test": "tsx scripts/template-regression.test.ts",
     "validate:seo": "tsx scripts/seo-static.test.ts",
     "validate:adsense": "tsx scripts/adsense-static.test.ts",
-    "validate:phase7": "tsx scripts/static-quality.test.ts"
+    "validate:phase7": "tsx scripts/static-quality.test.ts",
+    "test:calculators": "node --test calculators/catalog.test.mjs",
+    "validate:calculators": "node calculators/verify.mjs"
   },
   "dependencies": {
     "next": "16.2.10",

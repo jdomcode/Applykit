@@ -27,6 +27,7 @@ export function Footer({ locale }: Readonly<{ locale: Locale }>) {
           <Link href={getToolsPath(locale)} className="hover:text-slate-950">
             {dictionary.nav.tools}
           </Link>
+          <a href={locale === "es" ? "/es/calculadoras/" : "/en/calculators/"} className="hover:text-slate-950">{locale === "es" ? "Calculadoras" : "Calculators"}</a>
           <Link href={getAboutPath(locale)} className="hover:text-slate-950">
             {dictionary.footer.about}
           </Link>
