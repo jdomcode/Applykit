@@ -20,7 +20,7 @@
     "next": "16.2.10",
     "react": "19.2.7",
     "react-dom": "19.2.7",
-    "zod": "latest"
+    "zod": "4.4.3"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "4.3.2",
@@ -29,6 +29,6 @@
     "@types/react-dom": "19.2.3",
     "tailwindcss": "4.3.2",
     "typescript": "5.9.3",
-    "tsx": "latest"
+    "tsx": "4.23.1"
   }
 }
