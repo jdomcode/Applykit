@@ -1,4 +1,4 @@
-import { useRef, useState, type FormEvent } from "react";
+import { useRef, useState, useSyncExternalStore, type FormEvent } from "react";
 import type { Locale } from "@/lib/i18n/config";
 import type { ToolDefinition, ToolField } from "@/lib/tools/tools-data";
 import { Button } from "@/components/ui/button";
@@ -6,6 +6,10 @@ import { Input } from "@/components/ui/input";
 import { Select } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
 import { getToolExampleInputs } from "@/lib/tool-example-inputs";
+
+const subscribeToHydration = () => () => {};
+const clientReady = () => true;
+const serverReady = () => false;
 
 type ToolFormProps = Readonly<{
   tool: ToolDefinition;
@@ -44,6 +48,7 @@ function FieldControl({ field, locale }: Readonly<{ field: ToolField; locale: Lo
 export function ToolForm({ tool, locale, isGenerating, onGenerate, onClear }: ToolFormProps) {
   const copy = tool.translations[locale];
   const formRef = useRef<HTMLFormElement>(null);
+  const ready = useSyncExternalStore(subscribeToHydration, clientReady, serverReady);
   const [exampleStatus, setExampleStatus] = useState<"loaded" | "hasInput" | null>(null);
   const example = getToolExampleInputs(tool, locale);
   const isSpanish = locale === "es";
@@ -94,7 +99,7 @@ export function ToolForm({ tool, locale, isGenerating, onGenerate, onClear }: To
           {locale === "es" ? "Completa los campos para crear tu documento." : "Complete the fields below to create your document."}
         </p>
         {example ? (
-          <Button type="button" variant="secondary" onClick={loadExample} disabled={isGenerating} className="mt-4">
+          <Button type="button" variant="secondary" onClick={loadExample} disabled={!ready || isGenerating} className="mt-4">
             {isSpanish ? "Probar con un ejemplo" : "Try an example"}
           </Button>
         ) : null}
@@ -111,30 +116,35 @@ export function ToolForm({ tool, locale, isGenerating, onGenerate, onClear }: To
         </p>
       </div>
 
-      <form ref={formRef} className="mt-7 grid gap-5" onSubmit={handleSubmit} onReset={handleReset}>
-        {tool.fields.map((field) => {
-          const copy = field.translations[locale];
+      <noscript>
+        <p className="mt-3 text-sm leading-6 text-slate-600">{isSpanish ? "Activa JavaScript para generar el texto en tu navegador. El ejemplo resuelto está más abajo." : "Enable JavaScript to generate text in your browser. A worked example is available below."}</p>
+      </noscript>
+      <form ref={formRef} className="mt-7" onSubmit={handleSubmit} onReset={handleReset}>
+        <fieldset disabled={!ready} className="grid min-w-0 gap-5">
+          {tool.fields.map((field) => {
+            const copy = field.translations[locale];
 
-          return (
-            <div key={field.name} className="grid gap-2">
-              <label htmlFor={`field-${field.name}`} className="text-sm font-medium text-slate-800">
-                {copy.label}
-                {field.required ? <span className="text-slate-500"> *</span> : null}
-              </label>
-              <FieldControl field={field} locale={locale} />
-              {copy.helper ? <p className="text-xs leading-5 text-slate-500">{copy.helper}</p> : null}
-            </div>
-          );
-        })}
+            return (
+              <div key={field.name} className="grid gap-2">
+                <label htmlFor={`field-${field.name}`} className="text-sm font-medium text-slate-800">
+                  {copy.label}
+                  {field.required ? <span className="text-slate-500"> *</span> : null}
+                </label>
+                <FieldControl field={field} locale={locale} />
+                {copy.helper ? <p className="text-xs leading-5 text-slate-500">{copy.helper}</p> : null}
+              </div>
+            );
+          })}
 
-        <div className="flex flex-col gap-3 border-t border-[color:var(--border)] pt-5 sm:flex-row sm:items-center">
-          <Button type="submit" className="w-full sm:w-auto" disabled={isGenerating}>
-            {isGenerating ? (locale === "es" ? "Generando..." : "Generating...") : locale === "es" ? "Generar documento" : "Generate document"}
-          </Button>
-          <Button type="reset" variant="ghost" className="w-full sm:w-auto" disabled={isGenerating}>
-            {locale === "es" ? "Limpiar" : "Clear"}
-          </Button>
-        </div>
+          <div className="flex flex-col gap-3 border-t border-[color:var(--border)] pt-5 sm:flex-row sm:items-center">
+            <Button type="submit" className="w-full sm:w-auto" disabled={!ready || isGenerating}>
+              {isGenerating ? (locale === "es" ? "Generando..." : "Generating...") : locale === "es" ? "Generar documento" : "Generate document"}
+            </Button>
+            <Button type="reset" variant="ghost" className="w-full sm:w-auto" disabled={!ready || isGenerating}>
+              {locale === "es" ? "Limpiar" : "Clear"}
+            </Button>
+          </div>
+        </fieldset>
       </form>
     </section>
   );
