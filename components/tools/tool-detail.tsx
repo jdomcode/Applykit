@@ -14,6 +14,7 @@ import { AdSlot } from "@/components/ads/ad-slot";
 import { AdsenseScript } from "@/components/ads/adsense-script";
 import { canMonetizeGenerator } from "@/lib/site/adsense";
 import { getToolEditorialContent } from "@/lib/content-tool-editorial";
+import { getToolPurpose } from "@/lib/content-tool-purpose";
 
 function getDefaultFaq(locale: Locale): ToolFaqItem[] {
   return locale === "es"
@@ -89,6 +90,7 @@ export async function ToolDetail({ tool, locale }: Readonly<{ tool: ToolDefiniti
   const fallbackRelatedTools = allToolsResult.tools.filter((item) => item.slug !== tool.slug).slice(0, 3);
   const visibleRelatedTools = relatedTools.length > 0 ? relatedTools : fallbackRelatedTools;
   const editorial = getToolEditorialContent(tool.slug, locale);
+  const purpose = getToolPurpose(tool.slug, locale);
   const guidePaths: Record<string, [string, string]> = {
     "cover-letter-generator": ["how-to-write-a-cover-letter", "como-escribir-carta-presentacion"],
     "job-application-email-generator": ["how-to-email-your-resume", "como-enviar-cv-por-correo"],
@@ -112,25 +114,25 @@ export async function ToolDetail({ tool, locale }: Readonly<{ tool: ToolDefiniti
         </Link>
       </div>
 
-      <section className="brand-card grid min-w-0 gap-8 rounded-[2rem] p-6 sm:p-8 lg:grid-cols-[1fr_0.8fr] lg:items-start">
+      <section className="brand-card grid min-w-0 gap-6 rounded-2xl p-5 sm:p-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-start">
         <div>
-          <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-[color:var(--brand-border-strong)] bg-[linear-gradient(135deg,var(--brand-hero-from),var(--brand-hero-to))] text-sm font-semibold text-white">
-            {tool.icon}
-          </div>
-          <p className="mt-6 section-kicker">ApplyKit</p>
-          <h1 className="mt-4 text-balance text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl">{copy.title}</h1>
-          <p className="mt-5 text-lg leading-8 text-slate-600">{copy.description}</p>
-          {copy.introContent ? <p className="mt-4 text-base leading-7 text-slate-600">{copy.introContent}</p> : null}
+          <h1 className="text-balance font-serif text-3xl font-medium tracking-tight text-slate-950 sm:text-5xl">{copy.title}</h1>
+          <p className="mt-4 text-base leading-7 text-slate-600 sm:text-lg">{copy.description}</p>
+          {!purpose && copy.introContent ? <p className="mt-3 text-base leading-7 text-slate-600">{copy.introContent}</p> : null}
         </div>
 
-        <div className="rounded-3xl border border-[color:var(--border)] bg-white/86 p-5 sm:p-6">
-          <h2 className="text-lg font-semibold text-slate-950">{locale === "es" ? "Qué incluye" : "What it includes"}</h2>
-          <ul className="mt-4 space-y-3 text-sm leading-6 text-slate-600">
-            <li>{locale === "es" ? "Formulario simple, sin experiencia tipo chatbot." : "Simple form, no chatbot-style experience."}</li>
-            <li>{locale === "es" ? "Resultado editable y listo para copiar." : "Editable result ready to copy."}</li>
-            <li>{locale === "es" ? "Texto profesional basado en tu información." : "Professional text based on your information."}</li>
-          </ul>
-        </div>
+        {purpose ? (
+          <dl className="grid gap-4 border-t border-[color:var(--border)] pt-5 text-sm leading-6 text-slate-700 lg:border-t-0 lg:border-s lg:pt-0 lg:ps-6">
+            <div>
+              <dt className="font-semibold text-[color:var(--brand-accent-strong)]">{locale === "es" ? "Cuándo usarla" : "When to use it"}</dt>
+              <dd className="mt-1">{purpose.when}</dd>
+            </div>
+            <div>
+              <dt className="font-semibold text-[color:var(--brand-accent-strong)]">{locale === "es" ? "Antes de copiar" : "Before you copy"}</dt>
+              <dd className="mt-1">{purpose.check}</dd>
+            </div>
+          </dl>
+        ) : null}
       </section>
 
       <div className="mt-8"><ToolGenerator tool={tool} locale={locale} /></div>

@@ -1,24 +1,25 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f6f9fc;
-  --foreground: #0f172a;
-  --muted: #5b6b82;
-  --border: #d8e3f2;
-  --border-strong: #c4d3e8;
-  --surface: rgba(255, 255, 255, 0.96);
-  --surface-soft: #eef6ff;
-  --surface-subtle: #f8fbff;
-  --ring: #60a5fa;
-  --brand-accent: #2563eb;
-  --brand-accent-strong: #1d4ed8;
-  --brand-accent-soft: #dbeafe;
-  --brand-hero-from: #2563eb;
-  --brand-hero-to: #0ea5e9;
-  --brand-success: #10b981;
-  --brand-border: rgba(37, 99, 235, 0.12);
-  --brand-border-strong: rgba(37, 99, 235, 0.2);
-  --brand-soft: #eff6ff;
+  --background: #f8f6ef;
+  --foreground: #18322b;
+  --muted: #526159;
+  --border: #d8dfd6;
+  --border-strong: #b6c1b5;
+  --surface: #fffdf8;
+  --surface-soft: #e8ede5;
+  --surface-subtle: #f4f4ec;
+  --ring: #41735e;
+  --brand-accent: #285749;
+  --brand-accent-strong: #193d34;
+  --brand-accent-soft: #e3ebe2;
+  --brand-hero-from: #193d34;
+  --brand-hero-to: #193d34;
+  --brand-success: #267456;
+  --brand-border: #d8dfd6;
+  --brand-border-strong: #bac9bd;
+  --brand-soft: #eaf0e8;
+  --brand-brass: #8d5123;
 }
 
 * {
@@ -35,11 +36,7 @@ body {
   min-height: 100vh;
   margin: 0;
   overflow-x: clip;
-  background:
-    radial-gradient(circle at top left, rgba(37, 99, 235, 0.12), transparent 28rem),
-    radial-gradient(circle at top right, rgba(14, 165, 233, 0.1), transparent 22rem),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.55) 0%, rgba(246, 249, 252, 0.82) 100%),
-    var(--background);
+  background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
   text-rendering: optimizeLegibility;
@@ -62,7 +59,7 @@ body {
 }
 
 ::selection {
-  background: rgba(37, 99, 235, 0.16);
+  background: #d5e2d4;
   color: #0f172a;
 }
 
@@ -116,15 +113,13 @@ textarea {
 }
 
 .brand-card {
-  border: 1px solid var(--brand-border-strong);
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.94) 0%, rgba(248, 251, 255, 0.96) 100%);
-  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+  border: 1px solid var(--border);
+  background: var(--surface);
 }
 
 .brand-panel {
-  border: 1px solid rgba(216, 227, 242, 0.95);
-  background: rgba(255, 255, 255, 0.94);
-  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.06);
+  border: 1px solid var(--border);
+  background: var(--surface);
 }
 
 .brand-outline {
@@ -132,7 +127,7 @@ textarea {
 }
 
 .brand-soft {
-  background: linear-gradient(180deg, rgba(239, 246, 255, 0.75) 0%, rgba(255, 255, 255, 0.95) 100%);
+  background: var(--brand-soft);
 }
 
 .brand-subtle-grid {
@@ -143,15 +138,13 @@ textarea {
 }
 
 .card-surface {
-  border: 1px solid rgba(216, 227, 242, 0.95);
-  background: rgba(255, 255, 255, 0.94);
-  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+  border: 1px solid var(--border);
+  background: var(--surface);
 }
 
 .surface-glass {
-  border: 1px solid rgba(216, 227, 242, 0.95);
-  background: rgba(255, 255, 255, 0.82);
-  backdrop-filter: blur(16px);
+  border: 1px solid var(--border);
+  background: var(--surface);
 }
 
 .section-kicker {
@@ -178,3 +171,11 @@ textarea {
 .text-balance {
   text-wrap: balance;
 }
+
+
+.ak-editorial { font-family: Georgia, "Times New Roman", serif; font-weight: 400; letter-spacing: -.038em; }
+.ak-paper { background: #e9ede4 url("/brand/paper-grid.svg"); border: 1px solid var(--border); }
+.ak-document { background: var(--surface); border: 1px solid var(--border-strong); box-shadow: 4px 5px 0 #193d341a; }
+.ak-route { border-block-start: 1px solid var(--border-strong); }
+.ak-route:hover { background: var(--brand-soft); }
+.ak-example-label { color: var(--brand-brass); letter-spacing: .08em; }

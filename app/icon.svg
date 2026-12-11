@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ApplyKit">
-  <defs>
-    <linearGradient id="applykit-icon-gradient" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#2563EB"/>
-      <stop offset="1" stop-color="#0EA5E9"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="18" fill="url(#applykit-icon-gradient)"/>
-  <path d="M18.5 47 29.3 17h5.4L45.5 47h-6.3l-2.4-7.2H27.1L24.8 47h-6.3Zm10.4-12.8H35l-3.1-9.7-3 9.7Z" fill="#fff"/>
-  <path d="M44 14.5c2.7 1.8 4.9 4.2 6.5 7" stroke="#fff" stroke-opacity=".52" stroke-width="2.5" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="ApplyKit"><rect width="48" height="48" rx="11" fill="#193d34"/><path d="M14 9h13l7 7v20a2 2 0 0 1-2 2H14a2 2 0 0 1-2-2V11a2 2 0 0 1 2-2Z" fill="#fbf8f0"/><path d="M27 9v7h7" fill="none" stroke="#193d34" stroke-opacity=".63" stroke-width="1.6" stroke-linejoin="round"/><path d="m17.5 29 4-4 3 2.5 5-5" fill="none" stroke="#193d34" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M26.6 22.5h3v3" fill="none" stroke="#a26328" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
