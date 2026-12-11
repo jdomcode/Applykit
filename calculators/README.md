@@ -1,6 +1,6 @@
 # ApplyKit — career calculators
 
-92 new browser-based calculators + 8 existing writing generators = 100 tools. The existing Next.js export remains intact; `npm run build` appends self-contained static calculator pages to `out/` and extends the existing sitemap. Cloudflare Pages still uses the existing build command and output directory. No additional packages or APIs.
+292 browser-based calculators + 8 existing writing generators = 300 tools (200 added to the previous release). The existing Next.js export remains intact; `npm run build` appends self-contained static calculator pages to `out/` and extends the existing sitemap. Cloudflare Pages still uses the existing build command and output directory. No additional packages or APIs.
 
 ## Validation and release
 
@@ -14,7 +14,7 @@ npm run validate:seo
 npm run validate:adsense
 ```
 
-The 212 native Node tests and Chromium checks (184 form pages, 372 viewport checks and two search indexes) have already passed locally. The full Next.js build and the pre-existing generator regression are **not** certified by this release: npm packages could not be downloaded in the preparation environment. Static verification used actual calculator pages and a fixture representing the existing 28 routes, not real Next export pages. Run `npm run check` against the actual repository before deploying. Optional browser check: `python calculators/browser-check.py out` (requires Playwright and Chromium; inlines assets; no live HTTP or OS clipboard test).
+The 694 native Node tests have passed locally. See the attached QA report for browser results. The full Next.js build and the pre-existing generator regression are **not** certified by this release: npm packages could not be downloaded in the preparation environment. Static verification used actual calculator pages and a fixture representing the existing 28 routes, not real Next export pages. Run `npm run check` against the actual repository before deploying. Optional browser check: `python calculators/browser-check.py out` (requires Playwright and Chromium; inlines assets; no live HTTP or OS clipboard test).
 
 ## Adding a calculator later
 
@@ -29,4 +29,4 @@ Add one record in `catalog.mjs`: unique ID, category, both titles, bounded field
 - U.S. Department of Labor, overtime: https://www.dol.gov/agencies/whd/overtime/
 - CFPB, assess your spending: https://www.consumerfinance.gov/owning-a-home/prepare/assess-your-spending/
 
-The U.S. sources are contextual references, not automatic international labor-law rules or live data feeds. Google approval is not guaranteed.
+Additional contextual references: BLS labor turnover definitions (https://www.bls.gov/help/def/jt.htm) and CFPB compound interest (https://www.consumerfinance.gov/ask-cfpb/how-does-compound-interest-work-en-1683/). The U.S. sources are contextual references, not automatic international labor-law rules or live data feeds. Google approval is not guaranteed.

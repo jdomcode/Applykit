@@ -30,9 +30,9 @@ with sync_playwright() as p:
   if (i+1)%46==0:print(f'{i+1}/{len(rows)} forms: {functional} passed, {len(errors)} errors',flush=True)
  for route,term in [('/en/calculators/','salary'),('/es/calculadoras/','salario')]:
   try:
-   runtime.clear();page.set_content(html(route),wait_until='domcontentloaded');assert page.locator('[data-tool-card]:visible').count()==92;page.locator('#search').fill(term);assert 0<page.locator('[data-tool-card]:visible').count()<92;page.locator('#search').fill('zzzzzzzz');assert page.locator('[data-tool-card]:visible').count()==0;page.locator('#search').fill('');page.locator('#category').select_option('pay');assert page.locator('[data-tool-card]:visible').count()==16;assert not runtime;search_ok+=1
+   runtime.clear();page.set_content(html(route),wait_until='domcontentloaded');assert page.locator('[data-tool-card]:visible').count()==292;page.locator('#search').fill(term);assert 0<page.locator('[data-tool-card]:visible').count()<292;page.locator('#search').fill('zzzzzzzz');assert page.locator('[data-tool-card]:visible').count()==0;page.locator('#search').fill('');page.locator('#category').select_option('pay');assert page.locator('[data-tool-card]:visible').count()==36;assert not runtime;search_ok+=1
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1');layout+=1;page.set_viewport_size({'width':1440,'height':900});assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1');layout+=1
   except Exception as e:errors.append(f'{route}: {e}')
   page.set_viewport_size({'width':375,'height':812})
  browser.close()
-print(json.dumps({'forms_pass':functional,'forms_total':184,'viewport_checks_pass':layout,'viewport_checks_total':372,'search_pass':search_ok,'errors':errors},ensure_ascii=False,indent=2));sys.exit(bool(errors))
+print(json.dumps({'forms_pass':functional,'forms_total':len(rows),'viewport_checks_pass':layout,'viewport_checks_total':len(rows)*2+4,'search_pass':search_ok,'errors':errors},ensure_ascii=False,indent=2));sys.exit(bool(errors))
