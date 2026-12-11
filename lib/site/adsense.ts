@@ -1,11 +1,11 @@
-const LEGACY_ADSENSE_ENABLED = process.env.NEXT_PUBLIC_ENABLE_ADS === "true";
-
 export function isAdsenseEnabled() {
-  return process.env.NEXT_PUBLIC_ADSENSE_ENABLED === "true" || LEGACY_ADSENSE_ENABLED;
+  return process.env.NEXT_PUBLIC_ADSENSE_ENABLED === "true"
+    && process.env.NEXT_PUBLIC_ADSENSE_SITE_APPROVED === "true"
+    && process.env.NEXT_PUBLIC_ADSENSE_CONSENT_READY === "true";
 }
 
 export function shouldShowAdPlaceholders() {
-  return process.env.NEXT_PUBLIC_SHOW_AD_PLACEHOLDERS === "true";
+  return false; // No placeholder-only content in review or production.
 }
 
 export function getAdsenseClient() {
@@ -21,4 +21,10 @@ export function getAdsenseClient() {
 export function getAdsenseSlot(value: string | undefined) {
   const slot = value?.trim();
   return slot && /^\d+$/.test(slot) ? slot : null;
+}
+
+// Deliberately empty until the publisher records actual human editorial review.
+const reviewedGeneratorIds: readonly string[] = [];
+export function canMonetizeGenerator(slug: string) {
+  return isAdsenseEnabled() && reviewedGeneratorIds.includes(slug);
 }

@@ -1,0 +1,1935 @@
+[
+  {
+    "id": "cover-letter",
+    "paths": {
+      "en": "/en/guides/how-to-write-a-cover-letter",
+      "es": "/es/guias/como-escribir-carta-presentacion"
+    },
+    "translations": {
+      "en": {
+        "title": "How to Write a Cover Letter That Supports Your Job Application",
+        "seoTitle": "How to Write a Cover Letter: Structure, Example and Checklist | ApplyKit",
+        "seoDescription": "Learn how to write a focused cover letter, what to include, common mistakes to avoid, and how to adapt a draft to a specific job.",
+        "eyebrow": "Cover letter guide",
+        "summary": "A cover letter works best when it adds context to your resume instead of repeating it. This guide explains how to structure one, what hiring teams need to understand quickly, and how to turn a generic draft into a document that fits a specific role.",
+        "sections": [
+          {
+            "heading": "What a cover letter is supposed to do",
+            "paragraphs": [
+              "A cover letter is a short professional document that explains why you are applying, which parts of your background are most relevant, and why the role deserves a closer look at your resume. It is not a second resume and it should not list every job, tool, course, or responsibility you have had.",
+              "Its practical purpose is to connect the employer's need with the evidence in your background. A hiring manager should be able to understand your target role, your strongest relevant qualifications, and your reason for applying without having to infer those points from a long list of experience."
+            ]
+          },
+          {
+            "heading": "A simple structure that works for most applications",
+            "paragraphs": [
+              "Most cover letters can be organized into four short parts. Keeping the structure predictable makes the letter easier to scan and gives you more room to focus on the substance."
+            ],
+            "bullets": [
+              "Opening: name the role and company, and state your interest directly.",
+              "Fit: highlight one or two areas of experience or skill that relate to the job.",
+              "Motivation: explain why this opportunity makes sense for you without using generic praise.",
+              "Closing: thank the reader and express interest in discussing your fit further."
+            ]
+          },
+          {
+            "heading": "Choose evidence before you start writing",
+            "paragraphs": [
+              "Before drafting, read the job description and identify the two or three requirements that appear most central to the role. Then choose real experience that supports those requirements. This step prevents the letter from becoming a generic summary of your career.",
+              "Useful evidence can include a type of project you have worked on, a process you improved, a technology you use regularly, a responsibility you already perform, or a result you can describe accurately. You do not need an impressive metric for every point. Specific and truthful context is more useful than exaggerated claims."
+            ]
+          },
+          {
+            "heading": "How to personalize a generated draft",
+            "paragraphs": [
+              "A generated draft should be treated as a starting point. Before sending it, compare the text with the vacancy and replace broad phrases with details that are genuinely relevant to that employer.",
+              "For example, instead of saying that you have 'strong technical skills,' name the skills that matter for the role. Instead of saying that the company is 'an excellent organization,' mention a concrete reason the position fits your experience, interests, or next step."
+            ],
+            "bullets": [
+              "Confirm the company and role names are correct.",
+              "Remove any statement that you cannot support in an interview.",
+              "Match the terminology used in the vacancy when it accurately describes your experience.",
+              "Keep the strongest information near the beginning rather than saving it for the final paragraph.",
+              "Read the final version aloud to catch overly formal or repetitive wording."
+            ]
+          },
+          {
+            "heading": "Common cover letter mistakes",
+            "paragraphs": [
+              "The most common problem is not grammar; it is lack of relevance. A polished letter can still be weak when the same text could be sent to fifty unrelated employers.",
+              "Another frequent mistake is trying to sound more experienced than you are. Hiring teams can compare the letter with the resume and will usually notice inflated responsibilities or claims. A clear explanation of genuine experience is safer and more persuasive."
+            ],
+            "bullets": [
+              "Repeating the resume line by line.",
+              "Using the same opening for every employer without naming the actual role.",
+              "Making unsupported claims such as being the 'perfect candidate.'",
+              "Writing a full page of dense text when the important points fit in a few paragraphs.",
+              "Leaving placeholders, old company names, or details from a previous application in the final version."
+            ]
+          },
+          {
+            "heading": "When a cover letter may not be necessary",
+            "paragraphs": [
+              "Not every application requires a cover letter. Some systems only request a resume, while others make the letter optional. When an employer explicitly says not to send one, follow that instruction.",
+              "When it is optional, a cover letter is most useful when it can add information that the resume does not explain well: a career transition, a strong reason for targeting the role, relevant experience from another industry, or a concise explanation of how your current work connects to the position."
+            ]
+          },
+          {
+            "heading": "Final cover letter checklist",
+            "paragraphs": [
+              "Before sending, perform one final review from the employer's perspective. The letter should make the application easier to understand, not create more work for the reader."
+            ],
+            "bullets": [
+              "The correct role and company are named.",
+              "The letter contains specific, truthful evidence from your background.",
+              "The main skills mentioned are relevant to the vacancy.",
+              "The text does not invent achievements, certifications, or responsibilities.",
+              "The tone sounds professional but still natural.",
+              "The final version has been edited for this specific application."
+            ]
+          }
+        ],
+        "example": {
+          "heading": "Example: focused cover letter for a BI Analyst role",
+          "context": "Candidate profile: systems analyst with experience in Power BI, SQL, Power Query, data validation, and reporting. Target role: Business Intelligence Analyst.",
+          "text": "Dear Hiring Manager,\n\nI am applying for the Business Intelligence Analyst position at Northbridge Services. In my current systems and applications work, I use Power BI, SQL, and Power Query to validate data, investigate production issues, and turn operational information into reports that support business decisions.\n\nMy experience includes working with business teams to understand reporting needs, checking data quality across systems, and building or maintaining reporting solutions. This combination of technical analysis and user-facing support is particularly relevant to a role that requires both reliable data and clear communication with stakeholders.\n\nI am interested in this opportunity because it would allow me to focus more deeply on business intelligence and data modeling while building on the reporting and systems experience I already use in my current work.\n\nThank you for considering my application. I would welcome the opportunity to discuss how my experience could support your reporting and analytics needs.\n\nSincerely,\nJordan Rivera",
+          "whyItWorks": [
+            "It identifies the target role immediately.",
+            "It uses concrete tools and responsibilities instead of vague claims.",
+            "It explains the connection between the candidate's current work and the target role.",
+            "It stays focused on information that complements a resume."
+          ]
+        },
+        "faq": [
+          {
+            "question": "How long should a cover letter be?",
+            "answer": "It should be long enough to explain your fit without repeating your resume. For many applications, three to five concise paragraphs are sufficient."
+          },
+          {
+            "question": "Should I write a new cover letter for every job?",
+            "answer": "You can reuse a structure, but the final letter should be adapted to the role, company, and requirements that matter for that application."
+          },
+          {
+            "question": "Do I need to include every skill from the job description?",
+            "answer": "No. Focus on the strongest requirements you genuinely meet. Listing every keyword can make the letter less natural and may create claims you cannot support."
+          },
+          {
+            "question": "Can I use a generator and send the result immediately?",
+            "answer": "A generator can provide a structured first draft, but you should review it, verify every claim, and personalize it before sending."
+          },
+          {
+            "question": "What if I do not know the hiring manager's name?",
+            "answer": "A neutral greeting such as 'Dear Hiring Manager' or 'Dear Hiring Team' is appropriate when a specific contact is not available."
+          }
+        ]
+      },
+      "es": {
+        "title": "Cómo escribir una carta de presentación que apoye tu postulación",
+        "seoTitle": "Cómo escribir una carta de presentación: estructura, ejemplo y checklist | ApplyKit",
+        "seoDescription": "Aprende a escribir una carta de presentación enfocada, qué incluir, errores comunes y cómo adaptar un borrador a una vacante específica.",
+        "eyebrow": "Guía de carta de presentación",
+        "summary": "Una carta de presentación funciona mejor cuando agrega contexto al CV en lugar de repetirlo. Esta guía explica cómo estructurarla, qué necesita entender rápidamente un reclutador y cómo convertir un borrador genérico en un texto adaptado a una vacante concreta.",
+        "sections": [
+          {
+            "heading": "Para qué sirve realmente una carta de presentación",
+            "paragraphs": [
+              "Una carta de presentación es un documento profesional breve que explica por qué aplicas, qué parte de tu experiencia es más relevante y por qué tu perfil merece una revisión más detallada. No es un segundo CV y no debe enumerar cada empleo, herramienta, curso o responsabilidad que hayas tenido.",
+              "Su función práctica es conectar la necesidad de la empresa con evidencia de tu experiencia. La persona que revisa la postulación debería entender el puesto que buscas, tus fortalezas más relevantes y tu razón para aplicar sin tener que deducir esos puntos de una lista extensa de antecedentes."
+            ]
+          },
+          {
+            "heading": "Una estructura simple que funciona en la mayoría de las postulaciones",
+            "paragraphs": [
+              "La mayoría de las cartas pueden organizarse en cuatro partes breves. Una estructura predecible facilita la lectura y deja más espacio para concentrarte en lo que realmente aporta valor."
+            ],
+            "bullets": [
+              "Apertura: menciona el puesto y la empresa, y expresa tu interés de forma directa.",
+              "Ajuste al perfil: destaca una o dos áreas de experiencia o habilidades relacionadas con la vacante.",
+              "Motivación: explica por qué la oportunidad tiene sentido para ti sin recurrir a elogios genéricos.",
+              "Cierre: agradece el tiempo y expresa interés en conversar sobre tu perfil."
+            ]
+          },
+          {
+            "heading": "Selecciona evidencia antes de comenzar a redactar",
+            "paragraphs": [
+              "Antes de escribir, revisa la descripción de la vacante e identifica dos o tres requisitos que parezcan centrales. Luego elige experiencia real que respalde esos requisitos. Este paso evita que la carta termine siendo un resumen genérico de tu carrera.",
+              "La evidencia puede ser un tipo de proyecto, un proceso que hayas mejorado, una tecnología que uses con frecuencia, una responsabilidad que ya desempeñes o un resultado que puedas describir con precisión. No necesitas una métrica impresionante para cada punto. Un contexto específico y verdadero es más útil que una afirmación exagerada."
+            ]
+          },
+          {
+            "heading": "Cómo personalizar un borrador generado",
+            "paragraphs": [
+              "Un texto generado debe tratarse como punto de partida. Antes de enviarlo, compáralo con la vacante y sustituye frases amplias por detalles que sí sean relevantes para esa empresa.",
+              "Por ejemplo, en lugar de afirmar que tienes 'fuertes habilidades técnicas', menciona las habilidades que importan para el puesto. En lugar de decir que la empresa es 'excelente', explica una razón concreta por la que la posición encaja con tu experiencia, intereses o siguiente paso profesional."
+            ],
+            "bullets": [
+              "Confirma que el nombre de la empresa y del puesto sean correctos.",
+              "Elimina cualquier afirmación que no puedas respaldar en una entrevista.",
+              "Usa la terminología de la vacante cuando describa con precisión tu experiencia.",
+              "Coloca la información más fuerte al principio en vez de reservarla para el cierre.",
+              "Lee la versión final en voz alta para detectar frases demasiado formales o repetitivas."
+            ]
+          },
+          {
+            "heading": "Errores frecuentes en cartas de presentación",
+            "paragraphs": [
+              "El problema más común no es la gramática, sino la falta de relevancia. Una carta puede estar bien escrita y aun así ser débil si el mismo texto podría enviarse a cincuenta empresas distintas.",
+              "Otro error frecuente es intentar parecer más experimentado de lo que realmente eres. El reclutador puede comparar la carta con tu CV y notar responsabilidades o logros inflados. Una explicación clara de experiencia real es más segura y más convincente."
+            ],
+            "bullets": [
+              "Repetir el CV línea por línea.",
+              "Usar la misma apertura para todas las empresas sin mencionar la vacante real.",
+              "Hacer afirmaciones sin respaldo como decir que eres 'el candidato perfecto'.",
+              "Escribir una página completa de texto denso cuando los puntos importantes caben en pocos párrafos.",
+              "Dejar placeholders, nombres de empresas anteriores o detalles de otra postulación."
+            ]
+          },
+          {
+            "heading": "Cuándo puede no ser necesaria",
+            "paragraphs": [
+              "No todas las postulaciones requieren una carta de presentación. Algunos sistemas solo solicitan el CV y otros la marcan como opcional. Cuando una empresa indique expresamente que no la envíes, sigue esa instrucción.",
+              "Cuando sea opcional, puede aportar más valor si explica algo que el CV no muestra con claridad: una transición profesional, una razón fuerte para buscar ese puesto, experiencia relevante de otra industria o la conexión entre tu trabajo actual y la nueva posición."
+            ]
+          },
+          {
+            "heading": "Checklist final antes de enviar",
+            "paragraphs": [
+              "Haz una última revisión desde la perspectiva de la empresa. La carta debe facilitar la comprensión de tu candidatura, no crear trabajo adicional para quien la revisa."
+            ],
+            "bullets": [
+              "El puesto y la empresa son correctos.",
+              "Incluye evidencia específica y verdadera de tu experiencia.",
+              "Las habilidades mencionadas son relevantes para la vacante.",
+              "No inventa logros, certificaciones ni responsabilidades.",
+              "El tono es profesional pero natural.",
+              "La versión final fue adaptada a esta postulación concreta."
+            ]
+          }
+        ],
+        "example": {
+          "heading": "Ejemplo: carta enfocada para una posición de Analista BI",
+          "context": "Perfil: analista de sistemas con experiencia en Power BI, SQL, Power Query, validación de datos y reportería. Puesto objetivo: Analista de Business Intelligence.",
+          "text": "Estimado equipo de reclutamiento:\n\nMe postulo a la posición de Analista de Business Intelligence en Northbridge Services. En mi trabajo actual de sistemas y aplicaciones utilizo Power BI, SQL y Power Query para validar datos, investigar incidencias de producción y transformar información operativa en reportes que apoyan la toma de decisiones.\n\nMi experiencia incluye trabajar con áreas de negocio para entender necesidades de reportería, revisar la calidad de datos entre sistemas y construir o mantener soluciones de reportes. Esta combinación de análisis técnico y soporte a usuarios se relaciona directamente con una posición que requiere datos confiables y comunicación clara con las áreas involucradas.\n\nMe interesa esta oportunidad porque me permitiría profundizar en inteligencia de negocios y modelado de datos, aprovechando la experiencia en reportería y sistemas que ya utilizo en mi trabajo actual.\n\nGracias por considerar mi postulación. Quedo disponible para conversar sobre cómo mi experiencia puede apoyar sus necesidades de reportería y análisis.\n\nAtentamente,\nJordan Rivera",
+          "whyItWorks": [
+            "Identifica el puesto objetivo desde el inicio.",
+            "Usa herramientas y responsabilidades concretas en lugar de afirmaciones vagas.",
+            "Explica la conexión entre el trabajo actual y la posición objetivo.",
+            "Se concentra en información que complementa el CV."
+          ]
+        },
+        "faq": [
+          {
+            "question": "¿Qué tan larga debe ser una carta de presentación?",
+            "answer": "Debe ser lo bastante extensa para explicar tu ajuste al puesto sin repetir el CV. En muchas postulaciones bastan entre tres y cinco párrafos breves."
+          },
+          {
+            "question": "¿Debo escribir una carta nueva para cada empleo?",
+            "answer": "Puedes reutilizar una estructura, pero la versión final debe adaptarse al puesto, la empresa y los requisitos que importan en esa postulación."
+          },
+          {
+            "question": "¿Tengo que incluir todas las habilidades de la vacante?",
+            "answer": "No. Enfócate en los requisitos más importantes que realmente cumples. Copiar todas las palabras clave puede hacer que la carta suene poco natural y generar afirmaciones que no puedas respaldar."
+          },
+          {
+            "question": "¿Puedo usar un generador y enviar el resultado inmediatamente?",
+            "answer": "El generador puede darte un primer borrador estructurado, pero debes revisarlo, confirmar cada afirmación y personalizarlo antes de enviarlo."
+          },
+          {
+            "question": "¿Qué hago si no conozco el nombre del reclutador?",
+            "answer": "Puedes usar un saludo neutral como 'Estimado equipo de reclutamiento' cuando no tengas un contacto específico."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "job-application-email",
+    "paths": {
+      "en": "/en/guides/how-to-email-your-resume",
+      "es": "/es/guias/como-enviar-cv-por-correo"
+    },
+    "translations": {
+      "en": {
+        "title": "How to Email Your Resume for a Job Application",
+        "seoTitle": "How to Email Your Resume: Subject, Message and Examples | ApplyKit",
+        "seoDescription": "Learn how to write a professional job application email, choose a clear subject line, mention attachments, and avoid common mistakes when sending your resume.",
+        "eyebrow": "Job application email guide",
+        "summary": "A job application email should help the recipient understand who you are, which role you want, and what you attached without forcing them to read a long message. This guide explains the structure, subject line, attachment wording, follow-up decisions, and practical details that make a resume email easier to review.",
+        "sections": [
+          {
+            "heading": "What a job application email needs to accomplish",
+            "paragraphs": [
+              "The email that carries your resume is not a second cover letter. Its main job is to make the application easy to identify and easy to process. A recruiter should be able to see the target position, understand why you are contacting them, locate the attachment, and know how to reach you without searching through a long message.",
+              "For many applications, a concise email is stronger than an elaborate one. The resume and requested application materials contain the detailed evidence. The email provides context, professionalism, and a clear handoff to those materials."
+            ]
+          },
+          {
+            "heading": "Choose a subject line that identifies the application",
+            "paragraphs": [
+              "The subject line should reduce ambiguity. When a job posting gives an exact subject format or reference number, follow it. Otherwise, use a simple combination of the position and your name so the message can be recognized later in a crowded inbox.",
+              "Avoid vague subjects such as 'Job', 'CV', 'Hello', or 'Opportunity'. They provide no useful context and can make the application harder to retrieve."
+            ],
+            "bullets": [
+              "Application for Business Intelligence Analyst — Jordan Rivera",
+              "QA Analyst Application — Jordan Rivera",
+              "Resume for Systems Analyst Position — Jordan Rivera",
+              "Use a vacancy ID when the employer specifically requests one."
+            ]
+          },
+          {
+            "heading": "Use a short, professional message structure",
+            "paragraphs": [
+              "A practical application email usually needs four elements: a greeting, a direct statement of the role you are applying for, one short sentence of relevant context, and a closing that points to the attached resume or requested materials.",
+              "You do not need to reproduce your employment history in the body. If the employer requested a separate cover letter, attach it or follow the application instructions rather than turning the email itself into another full document."
+            ],
+            "bullets": [
+              "Greeting: address a named contact when you have one; otherwise use a neutral hiring-team greeting.",
+              "Purpose: state the position clearly in the first sentence.",
+              "Context: mention one relevant area of experience or a concise reason for applying.",
+              "Attachment: state what is attached and use a professional filename.",
+              "Closing: thank the recipient and include your name."
+            ]
+          },
+          {
+            "heading": "Mention attachments clearly and name files professionally",
+            "paragraphs": [
+              "A sentence such as 'I have attached my resume for your review' is usually enough. If the employer requested multiple files, name them briefly so the recipient can confirm the application is complete.",
+              "The attachment filename is part of the user experience. A file named 'resume-final-v7-new.pdf' creates unnecessary friction. A filename such as 'Jordan-Rivera-Resume.pdf' is easier to identify, save, and share internally. Before sending, open the attachment once to confirm that it is the correct version."
+            ],
+            "bullets": [
+              "Prefer a stable format requested by the employer, commonly PDF unless the posting asks for another format.",
+              "Include your name in the filename.",
+              "Remove internal version notes such as 'final', 'new', or 'edited'.",
+              "Check that the document opens and that no tracked changes or comments are visible."
+            ]
+          },
+          {
+            "heading": "Personalize without making the email long",
+            "paragraphs": [
+              "Personalization does not require several paragraphs. One accurate sentence can show that the message is tied to the vacancy. Mention a skill, responsibility, or area of experience that is central to the role and genuinely part of your background.",
+              "For example, a candidate applying for a BI role might mention experience with Power BI and SQL. A QA applicant might mention functional testing, API validation, or defect investigation. The purpose is to give the recruiter a useful reason to open the resume, not to summarize everything in it."
+            ]
+          },
+          {
+            "heading": "Common mistakes when emailing a resume",
+            "paragraphs": [
+              "Most problems are small but preventable. The message can be well written and still create a poor impression if the attachment is missing, the company name is wrong, or the recipient cannot tell which vacancy the email refers to.",
+              "A final thirty-second check is often more valuable than adding another paragraph."
+            ],
+            "bullets": [
+              "Forgetting to attach the resume after mentioning it in the message.",
+              "Sending the same generic email to unrelated positions.",
+              "Using an unclear subject line.",
+              "Attaching an outdated resume or a file with an unprofessional name.",
+              "Writing a long autobiography in the email body.",
+              "Using an email address or signature that does not look professional.",
+              "Copying several employers into the same message."
+            ]
+          },
+          {
+            "heading": "When and how to follow up",
+            "paragraphs": [
+              "A follow-up can be reasonable when the employer has not provided a timeline and the application remains relevant, but it should not become repeated pressure. Follow any timing or contact instructions in the vacancy first.",
+              "When you do follow up, reply in the same thread when practical so the original application remains visible. Keep the message short, identify the role, and ask whether any additional information is needed. If the employer says that only selected candidates will be contacted, respect that process."
+            ]
+          },
+          {
+            "heading": "Final checklist before you press Send",
+            "paragraphs": [
+              "Review the email as if you were the recruiter receiving it. Everything needed to identify and open the application should be obvious without extra effort."
+            ],
+            "bullets": [
+              "Recipient address is correct.",
+              "Subject line identifies the role.",
+              "Company and position names match the vacancy.",
+              "Message is concise and free of unsupported claims.",
+              "Resume and any requested documents are attached.",
+              "Files open correctly and have clear names.",
+              "Your name and contact information are accurate."
+            ]
+          }
+        ],
+        "example": {
+          "heading": "Example: concise resume email for a BI Analyst role",
+          "context": "Candidate profile: systems analyst with Power BI, SQL, Power Query, reporting, and data-quality experience. The employer requested a resume by email for a Business Intelligence Analyst vacancy.",
+          "text": "Subject: Business Intelligence Analyst Application — Jordan Rivera\n\nDear Hiring Team,\n\nI am writing to apply for the Business Intelligence Analyst position at Northbridge Services. My current work includes Power BI reporting, SQL-based data validation, and analysis of production issues, which aligns with the reporting and data-quality responsibilities described in the vacancy.\n\nI have attached my resume for your review. I would be glad to provide any additional information that may be useful during the selection process.\n\nThank you for your time and consideration.\n\nBest regards,\nJordan Rivera",
+          "whyItWorks": [
+            "The subject line makes the application identifiable before the email is opened.",
+            "The first sentence states the purpose and target role immediately.",
+            "The message includes relevant evidence without duplicating the full resume.",
+            "The attachment is mentioned clearly and the closing is direct."
+          ]
+        },
+        "faq": [
+          {
+            "question": "What should I write in the subject line when sending a resume?",
+            "answer": "Use the format requested in the job posting. When no format is given, include the role and your name, such as 'QA Analyst Application — Jordan Rivera'."
+          },
+          {
+            "question": "Should the email body be the same as my cover letter?",
+            "answer": "Usually no. Keep the email concise and use a separate cover letter when one is requested. The email should identify the application and direct the reader to the attached materials."
+          },
+          {
+            "question": "Should I attach my resume as PDF or Word?",
+            "answer": "Follow the employer's instructions. If no format is specified, use a stable professional format that preserves the document layout and opens reliably for the recipient."
+          },
+          {
+            "question": "What do I say when I attach my resume?",
+            "answer": "A simple sentence such as 'I have attached my resume for your review' is sufficient. Name additional attachments when the employer requested more than one document."
+          },
+          {
+            "question": "Can I send the same application email to several employers?",
+            "answer": "Reuse a structure if it saves time, but check the recipient, company, role, relevant experience, and attachments for every application before sending."
+          },
+          {
+            "question": "When should I follow up after emailing my resume?",
+            "answer": "Follow any timeline in the vacancy first. When no guidance is provided, a polite follow-up may be appropriate after a reasonable interval, but avoid repeated messages that pressure the recipient."
+          }
+        ]
+      },
+      "es": {
+        "title": "Cómo enviar tu CV por correo al aplicar a un trabajo",
+        "seoTitle": "Cómo enviar un CV por correo: asunto, mensaje y ejemplos | ApplyKit",
+        "seoDescription": "Aprende a redactar un correo profesional para enviar tu CV, elegir un asunto claro, mencionar adjuntos y evitar errores frecuentes al postularte.",
+        "eyebrow": "Guía de correo de postulación",
+        "summary": "Un correo para enviar tu CV debe permitir que el destinatario entienda quién eres, a qué posición aplicas y qué documento adjuntas sin obligarlo a leer un mensaje largo. Esta guía explica la estructura, el asunto, la forma de mencionar archivos, el seguimiento y los detalles prácticos que facilitan revisar una postulación.",
+        "sections": [
+          {
+            "heading": "Qué debe lograr un correo de postulación",
+            "paragraphs": [
+              "El correo que acompaña tu CV no tiene que convertirse en una segunda carta de presentación. Su función principal es hacer que la postulación sea fácil de identificar y procesar. Un reclutador debe poder ver la posición objetivo, entender por qué le escribes, encontrar el archivo adjunto y saber cómo contactarte sin revisar un mensaje extenso.",
+              "En muchas postulaciones, un correo breve funciona mejor que uno elaborado. El CV y los documentos solicitados contienen la evidencia detallada. El correo aporta contexto, profesionalidad y una transición clara hacia esos documentos."
+            ]
+          },
+          {
+            "heading": "Elige un asunto que identifique la postulación",
+            "paragraphs": [
+              "El asunto debe reducir la ambigüedad. Si la oferta indica un formato exacto o un número de referencia, respétalo. Cuando no exista una instrucción específica, combina el nombre de la posición con tu nombre para que el mensaje pueda localizarse fácilmente más adelante.",
+              "Evita asuntos vagos como 'Empleo', 'CV', 'Hola' u 'Oportunidad'. No aportan contexto y dificultan distinguir tu correo dentro de una bandeja de entrada con muchas aplicaciones."
+            ],
+            "bullets": [
+              "Postulación Analista de Business Intelligence — Jordan Rivera",
+              "Aplicación QA Analyst — Jordan Rivera",
+              "CV para posición de Analista de Sistemas — Jordan Rivera",
+              "Incluye el código de la vacante cuando la empresa lo solicite."
+            ]
+          },
+          {
+            "heading": "Usa una estructura breve y profesional",
+            "paragraphs": [
+              "Un correo práctico suele necesitar cuatro elementos: saludo, una frase directa indicando la posición, una oración breve con contexto relevante y un cierre que señale el CV o los documentos adjuntos.",
+              "No necesitas reproducir tu historial laboral en el cuerpo del mensaje. Si la empresa solicita una carta de presentación separada, adjúntala o sigue las instrucciones del proceso en lugar de convertir el correo en otro documento completo."
+            ],
+            "bullets": [
+              "Saludo: usa el nombre del contacto cuando lo tengas; de lo contrario, un saludo neutral al equipo de reclutamiento.",
+              "Propósito: menciona la posición claramente en la primera frase.",
+              "Contexto: incluye un área de experiencia relevante o una razón breve para aplicar.",
+              "Adjunto: indica qué archivo envías y usa un nombre profesional.",
+              "Cierre: agradece el tiempo e incluye tu nombre."
+            ]
+          },
+          {
+            "heading": "Menciona los adjuntos y usa nombres de archivo claros",
+            "paragraphs": [
+              "Una frase como 'Adjunto mi CV para su revisión' suele ser suficiente. Cuando la empresa solicita varios documentos, menciónalos brevemente para que la persona que recibe el correo pueda confirmar que la aplicación está completa.",
+              "El nombre del archivo también forma parte de la experiencia. Un documento llamado 'cv-final-v7-nuevo.pdf' genera fricción innecesaria. Un nombre como 'Jordan-Rivera-CV.pdf' es más fácil de identificar, guardar y compartir internamente. Antes de enviar, abre el archivo una vez para comprobar que es la versión correcta."
+            ],
+            "bullets": [
+              "Usa el formato solicitado por la empresa; cuando no haya instrucción, elige un formato estable que conserve correctamente el diseño.",
+              "Incluye tu nombre en el archivo.",
+              "Elimina notas internas como 'final', 'nuevo' o 'editado'.",
+              "Comprueba que el documento abra correctamente y que no muestre comentarios o cambios de edición."
+            ]
+          },
+          {
+            "heading": "Personaliza sin convertir el correo en un texto largo",
+            "paragraphs": [
+              "Personalizar no requiere varios párrafos. Una sola oración precisa puede demostrar que el mensaje está relacionado con la vacante. Menciona una habilidad, responsabilidad o área de experiencia central para el puesto y que forme parte real de tu trayectoria.",
+              "Por ejemplo, alguien que aplica a una posición BI puede mencionar Power BI y SQL. Una persona que aplica a QA puede mencionar pruebas funcionales, validación de APIs o investigación de incidencias. La finalidad es dar una razón útil para abrir el CV, no resumirlo por completo."
+            ]
+          },
+          {
+            "heading": "Errores frecuentes al enviar un CV por correo",
+            "paragraphs": [
+              "La mayoría de los problemas son pequeños y evitables. El mensaje puede estar bien redactado y aun así causar una mala impresión si falta el archivo, el nombre de la empresa es incorrecto o no queda claro a qué vacante corresponde.",
+              "Una revisión final de treinta segundos suele aportar más valor que añadir otro párrafo."
+            ],
+            "bullets": [
+              "Olvidar adjuntar el CV después de mencionarlo.",
+              "Enviar el mismo correo genérico a posiciones diferentes.",
+              "Usar un asunto poco claro.",
+              "Adjuntar un CV desactualizado o con un nombre de archivo poco profesional.",
+              "Escribir una autobiografía extensa en el cuerpo del correo.",
+              "Usar una dirección de correo o firma poco profesional.",
+              "Copiar a varias empresas en un mismo mensaje."
+            ]
+          },
+          {
+            "heading": "Cuándo y cómo dar seguimiento",
+            "paragraphs": [
+              "Un seguimiento puede ser razonable cuando la empresa no ha indicado un plazo y la vacante sigue vigente, pero no debe convertirse en presión repetida. Primero respeta cualquier instrucción de tiempo o contacto publicada en la oferta.",
+              "Cuando hagas seguimiento, responde en el mismo hilo cuando sea práctico para conservar visible la aplicación original. Mantén el texto breve, identifica la posición y pregunta si necesitan información adicional. Si la empresa indica que solo contactará a candidatos seleccionados, respeta ese proceso."
+            ]
+          },
+          {
+            "heading": "Checklist final antes de enviar",
+            "paragraphs": [
+              "Revisa el correo como si fueras la persona que lo recibe. Todo lo necesario para identificar y abrir la postulación debe ser evidente sin esfuerzo adicional."
+            ],
+            "bullets": [
+              "La dirección del destinatario es correcta.",
+              "El asunto identifica la posición.",
+              "Los nombres de empresa y puesto coinciden con la vacante.",
+              "El mensaje es breve y no contiene afirmaciones que no puedas respaldar.",
+              "El CV y los documentos solicitados están adjuntos.",
+              "Los archivos abren correctamente y tienen nombres claros.",
+              "Tu nombre e información de contacto son correctos."
+            ]
+          }
+        ],
+        "example": {
+          "heading": "Ejemplo: correo breve para una posición de Analista BI",
+          "context": "Perfil: analista de sistemas con experiencia en Power BI, SQL, Power Query, reportería y calidad de datos. La empresa solicitó recibir el CV por correo para una vacante de Analista de Business Intelligence.",
+          "text": "Asunto: Postulación Analista de Business Intelligence — Jordan Rivera\n\nEstimado equipo de reclutamiento:\n\nMe dirijo a ustedes para postularme a la posición de Analista de Business Intelligence en Northbridge Services. En mi trabajo actual utilizo Power BI, SQL y Power Query para reportería, validación de datos y análisis de incidencias, experiencia que se relaciona con las responsabilidades descritas en la vacante.\n\nAdjunto mi CV para su revisión. Quedo disponible para proporcionar cualquier información adicional que pueda ser útil durante el proceso de selección.\n\nGracias por su tiempo y consideración.\n\nAtentamente,\nJordan Rivera",
+          "whyItWorks": [
+            "El asunto permite identificar la postulación antes de abrir el correo.",
+            "La primera frase explica el propósito y la posición inmediatamente.",
+            "Incluye evidencia relevante sin duplicar todo el contenido del CV.",
+            "El adjunto se menciona con claridad y el cierre es directo."
+          ]
+        },
+        "faq": [
+          {
+            "question": "¿Qué debo poner en el asunto al enviar mi CV?",
+            "answer": "Usa el formato indicado en la oferta. Cuando no exista uno, incluye la posición y tu nombre, por ejemplo: 'Postulación QA Analyst — Jordan Rivera'."
+          },
+          {
+            "question": "¿El cuerpo del correo debe ser igual a mi carta de presentación?",
+            "answer": "Normalmente no. Mantén el correo breve y utiliza una carta separada cuando la empresa la solicite. El mensaje debe identificar la postulación y dirigir al lector hacia los documentos adjuntos."
+          },
+          {
+            "question": "¿Debo enviar el CV en PDF o Word?",
+            "answer": "Sigue las instrucciones de la empresa. Cuando no indique formato, utiliza uno profesional y estable que conserve el diseño y pueda abrirse con facilidad."
+          },
+          {
+            "question": "¿Qué digo cuando adjunto el CV?",
+            "answer": "Una frase simple como 'Adjunto mi CV para su revisión' es suficiente. Menciona otros archivos cuando la empresa haya solicitado más de un documento."
+          },
+          {
+            "question": "¿Puedo enviar el mismo correo a varias empresas?",
+            "answer": "Puedes reutilizar una estructura, pero revisa el destinatario, la empresa, la posición, la experiencia relevante y los archivos en cada postulación antes de enviarla."
+          },
+          {
+            "question": "¿Cuándo debo dar seguimiento después de enviar el CV?",
+            "answer": "Respeta primero cualquier plazo indicado en la oferta. Cuando no exista orientación, un seguimiento educado puede ser apropiado después de un intervalo razonable, evitando mensajes repetidos que presionen al destinatario."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "interview-follow-up",
+    "paths": {
+      "en": "/en/guides/how-to-follow-up-after-an-interview",
+      "es": "/es/guias/como-dar-seguimiento-despues-entrevista"
+    },
+    "translations": {
+      "en": {
+        "title": "How to Follow Up After a Job Interview Without Sounding Pushy",
+        "seoTitle": "How to Follow Up After an Interview: Timing, Examples and Checklist | ApplyKit",
+        "seoDescription": "Learn when to send an interview follow-up email, what to say, how to send a second follow-up, and which mistakes to avoid.",
+        "eyebrow": "Interview follow-up guide",
+        "summary": "A good interview follow-up is short, specific, and respectful of the employer's process. It should help the interviewer remember the conversation, reinforce your interest, and make it easy to reply without creating pressure. This guide explains timing, structure, first and second follow-ups, examples, and the situations where waiting is the better choice.",
+        "sections": [
+          {
+            "heading": "What an interview follow-up should accomplish",
+            "paragraphs": [
+              "The purpose of a follow-up is not to force a decision or ask for reassurance. Its job is to close the loop professionally after the interview. A useful message thanks the interviewer, identifies the role, briefly references the conversation, and confirms that you remain interested.",
+              "That may sound simple, but the distinction matters. A message centered on the employer's timeline and the conversation feels professional. A message centered on anxiety — repeated requests for updates, urgency, or explanations — can create unnecessary pressure. The best follow-up gives the recruiter or hiring manager an easy way to remember who you are and respond when there is something useful to share."
+            ]
+          },
+          {
+            "heading": "When to send the first follow-up",
+            "paragraphs": [
+              "A thank-you message is usually most useful when it is sent soon after the interview while the conversation is still fresh. In many situations, sending it later the same day or on the next business day is reasonable. If the interviewer specifically gave you a timeline, use that information rather than applying a generic rule.",
+              "There is a difference between a thank-you note and a status check. The first can be sent shortly after the interview. A request for an update should normally wait until the employer's stated timeline has passed. When no timeline was provided, allow enough business days for interviews, internal discussion, and scheduling before asking for status."
+            ],
+            "bullets": [
+              "Send the thank-you promptly while the conversation is still easy to recall.",
+              "Wait until an announced decision date has passed before asking for a status update.",
+              "Count business days rather than weekends when judging whether a delay is meaningful.",
+              "Respect instructions such as 'we will contact selected candidates' or requests not to follow up."
+            ]
+          },
+          {
+            "heading": "What to include in the message",
+            "paragraphs": [
+              "The strongest follow-ups are compact because the reader already has your resume and has already spoken with you. You do not need to reintroduce your entire career. Instead, include just enough context to identify the interview and connect your interest to something real that was discussed.",
+              "A useful structure is: greeting, thank-you, reference to the role or a discussion point, confirmation of interest, and a brief close. If the interviewer requested an additional document, portfolio sample, reference, or clarification, include it clearly rather than burying it after several paragraphs."
+            ],
+            "bullets": [
+              "Name the position so the message is easy to place.",
+              "Reference one genuine topic from the interview when it adds value.",
+              "Confirm interest without claiming the role is your only option.",
+              "Offer additional information only when relevant.",
+              "Keep the close simple and professional."
+            ]
+          },
+          {
+            "heading": "How to personalize without overexplaining",
+            "paragraphs": [
+              "A personalized follow-up does not need to summarize every question and answer. One specific detail is usually enough. You might mention the reporting challenge the team described, the responsibilities of the role, the type of project discussed, or a point that helped you understand the position better.",
+              "The detail should be accurate and naturally connected to your interest. Avoid manufacturing enthusiasm by repeating marketing language from the company website. If nothing specific needs to be added, a direct thank-you and confirmation of interest is better than an artificial paragraph."
+            ]
+          },
+          {
+            "heading": "How to send a second follow-up",
+            "paragraphs": [
+              "A second follow-up is appropriate only when the first message has not received a response and enough time has passed. It should be shorter than the first. The goal is to check whether the process is still active, not to restate your qualifications again.",
+              "Replying in the same email thread is often useful because it preserves the context. State that you are checking in regarding the role, confirm that you remain interested, and ask whether there is an updated timeline. After that, avoid sending repeated messages every few days. Hiring processes change for reasons that may have nothing to do with your candidacy, including approvals, scheduling, budgets, or internal priorities."
+            ],
+            "bullets": [
+              "Keep the second message to a few sentences.",
+              "Ask for an updated timeline rather than demanding a decision.",
+              "Use the same thread when practical.",
+              "Continue your broader job search instead of waiting on one process."
+            ]
+          },
+          {
+            "heading": "Common follow-up mistakes",
+            "paragraphs": [
+              "Most weak follow-ups are not harmful because of grammar. They are weak because they add pressure, sound generic, or repeat information the interviewer already has. The message should make the hiring team's work easier rather than creating another task for them.",
+              "Avoid interpreting silence as a personal signal. You usually do not know whether the delay is caused by more interviews, an absent decision-maker, a changed timeline, or an internal pause. Keep the language neutral and avoid emotional statements about how long you have been waiting."
+            ],
+            "bullets": [
+              "Sending several status requests within a short period.",
+              "Writing 'just checking again' without naming the role or providing context.",
+              "Asking why the employer has not responded.",
+              "Adding new achievements that were never discussed just to strengthen the message.",
+              "Using an urgent subject line for a normal hiring process.",
+              "Contacting multiple employees about the same update unless you were told to do so."
+            ]
+          },
+          {
+            "heading": "Different situations need different follow-ups",
+            "paragraphs": [
+              "The right message depends on what happened. After an initial screening, a short thank-you may be enough. After a technical or panel interview, mentioning one relevant discussion point can help. After a final interview, you can reinforce your interest while respecting the decision timeline the team shared.",
+              "If you receive another offer while waiting, the situation changes. You can inform the recruiter honestly that you have a decision deadline and ask whether they can share an updated timeline. Do not invent another offer to accelerate the process. If you are no longer interested, withdraw politely rather than disappearing after the employer invested time in interviews."
+            ]
+          },
+          {
+            "heading": "Final checklist before sending",
+            "paragraphs": [
+              "Read the message once from the interviewer's perspective. It should be immediately obvious who you are, which role you interviewed for, and why you are writing. The tone should remain calm even when you are eager for an answer."
+            ],
+            "bullets": [
+              "The interviewer or recruiter name is correct.",
+              "The role and company are correct.",
+              "Any date or timeline you mention matches what was actually discussed.",
+              "The message contains no pressure, accusation, or invented urgency.",
+              "The message is short enough to scan quickly.",
+              "Any promised attachment or additional information is actually included.",
+              "You have removed placeholders and reviewed the final wording before sending."
+            ]
+          }
+        ],
+        "example": {
+          "heading": "Example: follow-up after a Business Intelligence interview",
+          "context": "A candidate interviewed for a Business Intelligence Analyst role and discussed Power BI reporting, data quality, and collaboration with operational teams. The interviewer said the company expected to continue interviews during the week.",
+          "text": "Subject: Thank you — Business Intelligence Analyst interview\n\nHello Ms. Chen,\n\nThank you for taking the time to speak with me yesterday about the Business Intelligence Analyst position. I appreciated learning more about how the team uses Power BI reporting and data-quality checks to support operational decisions.\n\nThe conversation reinforced my interest in the role, particularly because my current work also includes reporting, SQL-based validation, and investigation of production data issues.\n\nThank you again for your time. I would be glad to provide any additional information that may be useful as you continue the process.\n\nBest regards,\nJordan Rivera",
+          "whyItWorks": [
+            "It identifies the interview and role immediately.",
+            "It references a real topic from the conversation instead of using generic praise.",
+            "It connects the candidate's experience to the role without repeating the entire resume.",
+            "It confirms interest while respecting the employer's timeline and does not demand a response."
+          ]
+        },
+        "faq": [
+          {
+            "question": "How soon should I follow up after an interview?",
+            "answer": "A brief thank-you can usually be sent later the same day or on the next business day. For a status request, wait until the timeline the employer gave you has passed. When no timeline was provided, allow a reasonable number of business days before checking in."
+          },
+          {
+            "question": "What should the subject line say?",
+            "answer": "Keep it descriptive and calm. Examples include 'Thank you — QA Analyst interview' or 'Follow-up — Business Intelligence Analyst'. Avoid urgent or vague subjects."
+          },
+          {
+            "question": "Should I follow up if the interviewer said they would contact me?",
+            "answer": "Yes, but respect the timeline they provided. A thank-you message can still be appropriate, while a status check should wait until the expected decision or update date has passed."
+          },
+          {
+            "question": "Can I send a second follow-up if nobody responds?",
+            "answer": "A short second message can be reasonable after enough time has passed. Ask whether there is an updated timeline, then avoid repeated messages that pressure the hiring team."
+          },
+          {
+            "question": "Should I mention another job offer?",
+            "answer": "Mention another offer only when it is real and you have a genuine decision deadline. State the deadline factually and ask whether the employer can share an updated timeline."
+          },
+          {
+            "question": "What if I made a mistake during the interview?",
+            "answer": "Do not use the follow-up to rewrite the entire interview. When a factual clarification is genuinely important, correct it briefly. Otherwise, focus on thanking the interviewer and confirming your interest."
+          }
+        ]
+      },
+      "es": {
+        "title": "Cómo dar seguimiento después de una entrevista sin parecer insistente",
+        "seoTitle": "Cómo dar seguimiento después de una entrevista: tiempos, ejemplos y checklist | ApplyKit",
+        "seoDescription": "Aprende cuándo enviar un correo de seguimiento después de una entrevista, qué escribir, cómo hacer un segundo seguimiento y qué errores evitar.",
+        "eyebrow": "Guía de seguimiento de entrevista",
+        "summary": "Un buen seguimiento después de una entrevista es breve, específico y respetuoso con el proceso de la empresa. Debe ayudar al entrevistador a recordar la conversación, reforzar tu interés y facilitar una respuesta sin crear presión. Esta guía explica los tiempos, la estructura, el primer y segundo seguimiento, ejemplos y los casos en que es mejor esperar.",
+        "sections": [
+          {
+            "heading": "Qué debe lograr un seguimiento después de la entrevista",
+            "paragraphs": [
+              "El propósito del seguimiento no es forzar una decisión ni pedir tranquilidad. Su función es cerrar profesionalmente la conversación después de la entrevista. Un mensaje útil agradece el tiempo, identifica la posición, hace una referencia breve a la conversación y confirma que mantienes tu interés.",
+              "La diferencia es importante. Un mensaje centrado en la conversación y en los tiempos de la empresa se percibe profesional. Un mensaje centrado en la ansiedad — solicitudes repetidas de actualización, urgencia o explicaciones — puede generar presión innecesaria. El mejor seguimiento facilita que el reclutador o gerente recuerde quién eres y responda cuando tenga información útil."
+            ]
+          },
+          {
+            "heading": "Cuándo enviar el primer seguimiento",
+            "paragraphs": [
+              "Un mensaje de agradecimiento suele ser más útil cuando se envía poco después de la entrevista, mientras la conversación todavía está fresca. En muchas situaciones, enviarlo más tarde ese mismo día o el siguiente día laborable es razonable. Cuando el entrevistador te da un plazo específico, utiliza esa información en lugar de aplicar una regla genérica.",
+              "Hay una diferencia entre agradecer y pedir una actualización. El agradecimiento puede enviarse pronto. Una consulta sobre el estado del proceso normalmente debe esperar hasta que pase el plazo comunicado por la empresa. Cuando no se indicó un plazo, deja suficientes días laborables para otras entrevistas, conversaciones internas y coordinación antes de solicitar novedades."
+            ],
+            "bullets": [
+              "Envía el agradecimiento pronto, mientras la conversación todavía es fácil de recordar.",
+              "Espera a que pase la fecha indicada antes de pedir una actualización del proceso.",
+              "Cuenta días laborables en lugar de fines de semana al evaluar una demora.",
+              "Respeta instrucciones como 'contactaremos a los candidatos seleccionados' o solicitudes expresas de no dar seguimiento."
+            ]
+          },
+          {
+            "heading": "Qué incluir en el mensaje",
+            "paragraphs": [
+              "Los seguimientos más efectivos son compactos porque la persona ya tiene tu CV y ya conversó contigo. No necesitas volver a presentar toda tu trayectoria. Incluye solo el contexto necesario para identificar la entrevista y relacionar tu interés con algo real que se habló.",
+              "Una estructura útil es: saludo, agradecimiento, referencia al puesto o a un punto de la conversación, confirmación de interés y cierre breve. Cuando el entrevistador haya solicitado un documento adicional, una muestra de trabajo, referencias o una aclaración, inclúyelo claramente en lugar de esconderlo después de varios párrafos."
+            ],
+            "bullets": [
+              "Menciona la posición para que el mensaje pueda ubicarse rápidamente.",
+              "Haz referencia a un tema real de la entrevista cuando aporte valor.",
+              "Confirma tu interés sin afirmar que es tu única opción.",
+              "Ofrece información adicional solo cuando sea relevante.",
+              "Mantén el cierre simple y profesional."
+            ]
+          },
+          {
+            "heading": "Cómo personalizar sin explicar demasiado",
+            "paragraphs": [
+              "Un seguimiento personalizado no necesita resumir todas las preguntas y respuestas de la entrevista. Un detalle específico suele ser suficiente. Puedes mencionar un reto de reportería descrito por el equipo, las responsabilidades del puesto, el tipo de proyecto comentado o un punto que te ayudó a entender mejor la posición.",
+              "El detalle debe ser correcto y estar relacionado de forma natural con tu interés. Evita fabricar entusiasmo repitiendo lenguaje de marketing de la empresa. Cuando no haya un punto específico que aportar, un agradecimiento directo y una confirmación de interés son mejores que un párrafo artificial."
+            ]
+          },
+          {
+            "heading": "Cómo enviar un segundo seguimiento",
+            "paragraphs": [
+              "Un segundo seguimiento es apropiado solo cuando el primer mensaje no ha recibido respuesta y ha pasado suficiente tiempo. Debe ser más corto que el primero. El objetivo es comprobar si el proceso continúa activo, no volver a explicar todas tus cualificaciones.",
+              "Responder dentro del mismo hilo suele ser útil porque mantiene visible el contexto. Indica que estás dando seguimiento a la posición, confirma que mantienes tu interés y pregunta si existe un plazo actualizado. Después de eso, evita enviar mensajes repetidos cada pocos días. Los procesos pueden cambiar por aprobaciones, agendas, presupuesto o prioridades internas sin que tenga relación directa contigo."
+            ],
+            "bullets": [
+              "Mantén el segundo mensaje en pocas frases.",
+              "Pregunta por un plazo actualizado en lugar de exigir una decisión.",
+              "Utiliza el mismo hilo cuando resulte práctico.",
+              "Continúa tu búsqueda de empleo en lugar de detenerte por un solo proceso."
+            ]
+          },
+          {
+            "heading": "Errores frecuentes al dar seguimiento",
+            "paragraphs": [
+              "La mayoría de los seguimientos débiles no fallan por gramática. Fallan porque añaden presión, suenan genéricos o repiten información que el entrevistador ya tiene. El mensaje debe facilitar el trabajo del equipo de contratación, no crear otra obligación innecesaria.",
+              "Evita interpretar el silencio como una señal personal. Normalmente no sabes si la demora se debe a más entrevistas, ausencia de una persona que toma decisiones, cambios de calendario o una pausa interna. Mantén un lenguaje neutral y evita comentarios emocionales sobre cuánto tiempo llevas esperando."
+            ],
+            "bullets": [
+              "Enviar varias solicitudes de estado en un periodo corto.",
+              "Escribir 'solo verificando otra vez' sin identificar el puesto ni aportar contexto.",
+              "Preguntar por qué la empresa todavía no ha respondido.",
+              "Añadir logros nuevos que nunca se discutieron solo para fortalecer el mensaje.",
+              "Usar un asunto urgente para un proceso normal de contratación.",
+              "Contactar a varios empleados sobre la misma actualización sin que te hayan indicado hacerlo."
+            ]
+          },
+          {
+            "heading": "Situaciones diferentes necesitan seguimientos diferentes",
+            "paragraphs": [
+              "El mensaje adecuado depende de lo que ocurrió. Después de una entrevista inicial, un agradecimiento breve puede ser suficiente. Después de una entrevista técnica o con panel, mencionar un punto relevante de la conversación puede aportar contexto. Después de una entrevista final, puedes reafirmar tu interés respetando el plazo de decisión compartido por el equipo.",
+              "Cuando recibes otra oferta mientras esperas, la situación cambia. Puedes informar al reclutador de forma honesta que tienes una fecha límite para responder y preguntar si puede compartir un plazo actualizado. No inventes otra oferta para acelerar el proceso. Cuando ya no te interese la oportunidad, retírate de forma educada en lugar de desaparecer después de que la empresa haya invertido tiempo en entrevistas."
+            ]
+          },
+          {
+            "heading": "Checklist final antes de enviar",
+            "paragraphs": [
+              "Lee el mensaje una vez desde la perspectiva del entrevistador. Debe quedar claro inmediatamente quién eres, para qué posición te entrevistaron y por qué escribes. El tono debe mantenerse calmado aunque tengas mucho interés en recibir una respuesta."
+            ],
+            "bullets": [
+              "El nombre del entrevistador o reclutador es correcto.",
+              "La posición y la empresa son correctas.",
+              "Cualquier fecha o plazo mencionado coincide con lo que realmente se habló.",
+              "El mensaje no contiene presión, acusaciones ni urgencia inventada.",
+              "El texto es suficientemente breve para revisarse rápido.",
+              "Cualquier archivo o información adicional prometida está realmente incluida.",
+              "Eliminaste placeholders y revisaste el texto final antes de enviarlo."
+            ]
+          }
+        ],
+        "example": {
+          "heading": "Ejemplo: seguimiento después de entrevista para Analista BI",
+          "context": "Una persona se entrevistó para una posición de Analista de Business Intelligence y conversó sobre reportería en Power BI, calidad de datos y colaboración con equipos operativos. La entrevistadora indicó que la empresa continuaría entrevistando candidatos durante la semana.",
+          "text": "Asunto: Gracias — Entrevista Analista de Business Intelligence\n\nHola, Sra. Chen:\n\nGracias por tomarse el tiempo de conversar conmigo ayer sobre la posición de Analista de Business Intelligence. Aprecié conocer mejor cómo el equipo utiliza la reportería en Power BI y los controles de calidad de datos para apoyar las decisiones operativas.\n\nLa conversación reforzó mi interés en la posición, especialmente porque mi trabajo actual también incluye reportería, validación con SQL e investigación de incidencias de datos en producción.\n\nGracias nuevamente por su tiempo. Quedo disponible para proporcionar cualquier información adicional que pueda ser útil mientras continúa el proceso.\n\nAtentamente,\nJordan Rivera",
+          "whyItWorks": [
+            "Identifica inmediatamente la entrevista y la posición.",
+            "Hace referencia a un tema real de la conversación en lugar de usar elogios genéricos.",
+            "Relaciona la experiencia de la persona con el puesto sin repetir todo el CV.",
+            "Confirma el interés respetando los tiempos de la empresa y sin exigir una respuesta."
+          ]
+        },
+        "faq": [
+          {
+            "question": "¿Cuánto tiempo debo esperar para dar seguimiento después de una entrevista?",
+            "answer": "Un agradecimiento breve normalmente puede enviarse más tarde ese mismo día o el siguiente día laborable. Para pedir una actualización, espera hasta que pase el plazo indicado por la empresa. Cuando no haya plazo, deja pasar un número razonable de días laborables antes de consultar."
+          },
+          {
+            "question": "¿Qué pongo en el asunto del correo?",
+            "answer": "Usa un asunto descriptivo y calmado, por ejemplo: 'Gracias — Entrevista QA Analyst' o 'Seguimiento — Analista de Business Intelligence'. Evita asuntos vagos o urgentes."
+          },
+          {
+            "question": "¿Debo dar seguimiento si el entrevistador dijo que me contactaría?",
+            "answer": "Sí puedes enviar un agradecimiento, pero respeta el plazo que indicó. Para preguntar por el estado del proceso, espera hasta que pase la fecha aproximada de decisión o actualización."
+          },
+          {
+            "question": "¿Puedo enviar un segundo seguimiento si nadie responde?",
+            "answer": "Un segundo mensaje corto puede ser razonable después de que haya pasado suficiente tiempo. Pregunta si existe un plazo actualizado y luego evita mensajes repetidos que presionen al equipo."
+          },
+          {
+            "question": "¿Debo mencionar que tengo otra oferta de trabajo?",
+            "answer": "Menciónala únicamente cuando sea real y tengas una fecha auténtica para responder. Expón el plazo de forma objetiva y pregunta si pueden compartir una actualización del proceso."
+          },
+          {
+            "question": "¿Qué hago si cometí un error durante la entrevista?",
+            "answer": "No uses el seguimiento para rehacer toda la entrevista. Cuando una aclaración factual sea realmente importante, corrígela brevemente. En los demás casos, enfócate en agradecer y confirmar tu interés."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "recruiter-message",
+    "paths": {
+      "en": "/en/guides/how-to-message-a-recruiter-on-linkedin",
+      "es": "/es/guias/como-escribir-a-un-reclutador-en-linkedin"
+    },
+    "translations": {
+      "en": {
+        "title": "How to Message a Recruiter on LinkedIn Without Sounding Generic",
+        "seoTitle": "How to Message a Recruiter on LinkedIn: Examples and Checklist | ApplyKit",
+        "seoDescription": "Learn how to write a concise LinkedIn message to a recruiter, what to include, what to avoid, and how to follow up professionally.",
+        "eyebrow": "Recruiter outreach guide",
+        "summary": "A useful recruiter message is short, specific, easy to answer, and based on a real reason for reaching out. This guide explains how to introduce yourself, show relevance without repeating your resume, choose an appropriate call to action, and follow up without becoming repetitive.",
+        "sections": [
+          {
+            "heading": "Know why you are contacting this recruiter",
+            "paragraphs": [
+              "Before writing, decide what you actually want from the conversation. You may be responding to a vacancy, asking whether your background fits a hiring area, introducing yourself after seeing the recruiter work on roles in your field, or following up after a previous interaction.",
+              "A clear purpose makes the message easier to write and easier to answer. Messages that simply say 'I am looking for opportunities' create work for the recruiter because they do not explain what type of role, location, seniority, or specialization is relevant."
+            ],
+            "bullets": [
+              "Identify the role or job family you are targeting.",
+              "Know whether the recruiter appears to hire for that area.",
+              "Use one clear objective per message rather than asking for several favors at once."
+            ]
+          },
+          {
+            "heading": "Open with context instead of a generic greeting",
+            "paragraphs": [
+              "The first sentence should explain why you chose this recruiter. Context can be a vacancy they posted, a hiring area they represent, a conversation you had, or a shared professional topic. This immediately separates your message from mass outreach.",
+              "You do not need to flatter the recruiter or write a long introduction. A simple sentence such as 'I saw that you recruit for data and analytics roles' provides enough context when it is true."
+            ]
+          },
+          {
+            "heading": "Summarize your fit in one or two sentences",
+            "paragraphs": [
+              "Recruiters usually need a quick reason to decide whether your profile is relevant. Mention your current role or experience level, the type of work you do, and two or three skills that connect to the jobs you are targeting.",
+              "Avoid copying your entire LinkedIn About section or resume summary. The message should create enough interest to open your profile, not replace the profile."
+            ],
+            "bullets": [
+              "Use specific skills only when they matter to the target role.",
+              "Keep claims factual and supportable in an interview.",
+              "Do not list every technology, certification, or responsibility you have."
+            ]
+          },
+          {
+            "heading": "Make the call to action easy to answer",
+            "paragraphs": [
+              "A recruiter is more likely to respond when the next step is clear and low effort. Instead of asking for a job, a referral, a resume review, and a meeting in the same message, ask one focused question.",
+              "Good calls to action include asking whether your background could be relevant to a specific opening, whether the recruiter handles roles in your area, or whether you may send a resume for consideration. The goal is to start a professional conversation rather than pressure the recipient into an immediate commitment."
+            ]
+          },
+          {
+            "heading": "Connection request versus direct message",
+            "paragraphs": [
+              "A connection request has very limited space, so use it only for context and relevance. After the recruiter accepts, you can send a slightly fuller message. If LinkedIn allows you to message the recruiter directly because of a shared group, premium feature, or open profile, the same principle applies: concise first contact, more detail only when useful.",
+              "Do not send the exact same text through several channels at the same time. A LinkedIn message followed immediately by email, another LinkedIn message, and a connection request can feel more like pressure than professional follow-up."
+            ]
+          },
+          {
+            "heading": "How and when to follow up",
+            "paragraphs": [
+              "Recruiters may not respond because the timing is wrong, the role has changed, they receive many messages, or your profile is not relevant to their current searches. A lack of response is not automatically a signal to send daily reminders.",
+              "One concise follow-up after several business days can be reasonable when the opportunity is still active. Use it to restate the role or topic and make it easy for the recruiter to close the loop. If there is still no response, move on and continue your search."
+            ],
+            "bullets": [
+              "Do not send repeated 'just checking in' messages without new context.",
+              "Keep the second message shorter than the first.",
+              "Stop after a reasonable follow-up instead of escalating the frequency."
+            ]
+          },
+          {
+            "heading": "Common recruiter-message mistakes",
+            "paragraphs": [
+              "The most common mistake is making the message about your need rather than the recruiter's ability to evaluate fit. Recruiters need to understand what type of candidate you are and where you may fit before they can help.",
+              "Another mistake is trying to sound unusually impressive. Phrases such as 'I am the perfect candidate' or 'I guarantee I can transform your organization' are difficult to support and usually reduce credibility."
+            ],
+            "bullets": [
+              "Sending the same generic message to recruiters in unrelated specialties.",
+              "Asking for a referral before establishing any professional context.",
+              "Writing several long paragraphs that duplicate your resume.",
+              "Using urgency or guilt to force a response.",
+              "Leaving old company names, job titles, or placeholders from another message."
+            ]
+          },
+          {
+            "heading": "Final recruiter outreach checklist",
+            "paragraphs": [
+              "Before sending, read the message from the recruiter's perspective. It should take only a few seconds to understand who you are, why you contacted them, what type of opportunity is relevant, and what response would help."
+            ],
+            "bullets": [
+              "The recruiter and target role are relevant to each other.",
+              "The opening explains why you are reaching out.",
+              "Your background is summarized in one or two specific sentences.",
+              "The message contains one clear, reasonable call to action.",
+              "There are no exaggerated claims or unnecessary personal details.",
+              "The final version sounds like an individual message, not a mass template."
+            ]
+          }
+        ],
+        "example": {
+          "heading": "Example: LinkedIn message to a recruiter for QA roles",
+          "context": "Candidate profile: QA and applications analyst with experience in functional testing, Postman, SQL, production incident analysis, and business applications. Target: QA Analyst or Application QA roles.",
+          "text": "Hello Maya,\n\nI saw that you recruit for QA and software delivery roles. I currently work in applications QA, where I handle functional testing, API validation with Postman, SQL-based investigation, and production issue analysis.\n\nI am exploring QA Analyst opportunities where that combination of testing and application support is relevant. If you are currently working on roles in this area, I would be glad to share my resume or provide more context on my experience.\n\nThank you for your time.",
+          "whyItWorks": [
+            "It explains why this specific recruiter was contacted.",
+            "It summarizes relevant experience without copying a full resume.",
+            "It names the target role clearly.",
+            "It asks for a simple next step instead of demanding a referral or interview."
+          ]
+        },
+        "faq": [
+          {
+            "question": "How long should a LinkedIn message to a recruiter be?",
+            "answer": "Keep the first message concise enough to scan quickly. A few short paragraphs are usually sufficient to explain the context, your fit, and one clear next step."
+          },
+          {
+            "question": "Should I attach my resume in the first message?",
+            "answer": "Only when the platform and context make it appropriate. In many cases, it is cleaner to ask whether the recruiter would like the resume or to direct them to your complete LinkedIn profile first."
+          },
+          {
+            "question": "Can I message a recruiter when there is no open job?",
+            "answer": "Yes, when the recruiter works in your field and you have a clear professional reason to introduce yourself. Do not assume they have an immediate vacancy; frame the message as an introduction."
+          },
+          {
+            "question": "How many recruiters should I contact?",
+            "answer": "There is no useful universal number. Prioritize recruiters who actually work with your role, industry, location, or skill area rather than sending the same message to a large unrelated list."
+          },
+          {
+            "question": "What should I do if the recruiter does not reply?",
+            "answer": "One brief follow-up after several business days can be reasonable. If there is still no response, continue your search instead of sending repeated reminders."
+          },
+          {
+            "question": "Should I ask directly for a referral?",
+            "answer": "Usually not in a cold first message. First establish relevance and context. A referral request is more appropriate when there is already a relationship or the recruiter has indicated that your profile fits a role."
+          }
+        ]
+      },
+      "es": {
+        "title": "Cómo escribir a un reclutador en LinkedIn sin sonar genérico",
+        "seoTitle": "Cómo escribir a un reclutador en LinkedIn: ejemplos y checklist | ApplyKit",
+        "seoDescription": "Aprende a escribir un mensaje breve a un reclutador en LinkedIn, qué incluir, qué evitar y cómo dar seguimiento de forma profesional.",
+        "eyebrow": "Guía para contactar reclutadores",
+        "summary": "Un buen mensaje para un reclutador es breve, específico, fácil de responder y parte de una razón real para iniciar el contacto. Esta guía explica cómo presentarte, demostrar relevancia sin copiar tu CV, elegir una llamada a la acción adecuada y dar seguimiento sin resultar repetitivo.",
+        "sections": [
+          {
+            "heading": "Define por qué estás contactando a ese reclutador",
+            "paragraphs": [
+              "Antes de escribir, decide qué buscas realmente con la conversación. Puede ser responder a una vacante, preguntar si tu perfil encaja en un área de contratación, presentarte porque el reclutador trabaja posiciones de tu especialidad o continuar una interacción anterior.",
+              "Un propósito claro facilita tanto la redacción como la respuesta. Mensajes que solo dicen 'estoy buscando oportunidades' obligan al reclutador a adivinar qué tipo de puesto, ubicación, nivel o especialidad te interesa."
+            ],
+            "bullets": [
+              "Identifica el puesto o familia de roles que buscas.",
+              "Comprueba que el reclutador realmente trabaje con esa área.",
+              "Usa un solo objetivo claro por mensaje en lugar de pedir varios favores a la vez."
+            ]
+          },
+          {
+            "heading": "Abre con contexto, no con un saludo genérico",
+            "paragraphs": [
+              "La primera frase debe explicar por qué elegiste contactar a esa persona. El contexto puede ser una vacante que publicó, un área de contratación que maneja, una conversación previa o un tema profesional relacionado. Esto diferencia tu mensaje de un envío masivo.",
+              "No necesitas halagar al reclutador ni escribir una introducción extensa. Una frase sencilla como 'Vi que trabajas con posiciones de datos y analítica' aporta suficiente contexto cuando es verdadera."
+            ]
+          },
+          {
+            "heading": "Resume tu encaje en una o dos frases",
+            "paragraphs": [
+              "El reclutador necesita una razón rápida para decidir si tu perfil puede ser relevante. Menciona tu rol actual o nivel de experiencia, el tipo de trabajo que realizas y dos o tres habilidades relacionadas con las posiciones que buscas.",
+              "Evita copiar toda la sección Acerca de de LinkedIn o el resumen de tu CV. El mensaje debe generar suficiente interés para abrir tu perfil, no sustituirlo."
+            ],
+            "bullets": [
+              "Menciona habilidades específicas solo cuando importen para el puesto objetivo.",
+              "Mantén afirmaciones objetivas que puedas respaldar en una entrevista.",
+              "No enumeres todas tus tecnologías, certificaciones y responsabilidades."
+            ]
+          },
+          {
+            "heading": "Haz que la llamada a la acción sea fácil de responder",
+            "paragraphs": [
+              "Es más probable obtener una respuesta cuando el siguiente paso es claro y requiere poco esfuerzo. En lugar de pedir empleo, referencia, revisión del CV y reunión en el mismo mensaje, plantea una sola pregunta concreta.",
+              "Puedes preguntar si tu experiencia podría ser relevante para una vacante específica, si el reclutador maneja posiciones de tu área o si puedes enviar tu CV para consideración. El objetivo es iniciar una conversación profesional, no presionar por un compromiso inmediato."
+            ]
+          },
+          {
+            "heading": "Solicitud de conexión frente a mensaje directo",
+            "paragraphs": [
+              "La solicitud de conexión tiene muy poco espacio, por lo que conviene usarla solo para contexto y relevancia. Después de que la acepten puedes enviar un mensaje un poco más completo. Si LinkedIn permite escribir directamente por un grupo compartido, una función premium o un perfil abierto, aplica la misma regla: primer contacto breve y más detalle solo cuando sea útil.",
+              "Evita enviar exactamente el mismo texto por varios canales al mismo tiempo. Un mensaje en LinkedIn seguido de correo, otro mensaje y una solicitud de conexión inmediata puede sentirse más como presión que como seguimiento profesional."
+            ]
+          },
+          {
+            "heading": "Cómo y cuándo dar seguimiento",
+            "paragraphs": [
+              "Un reclutador puede no responder porque el momento no es adecuado, la vacante cambió, recibe muchos mensajes o tu perfil no coincide con sus búsquedas actuales. La ausencia de respuesta no significa que debas enviar recordatorios todos los días.",
+              "Un seguimiento breve después de varios días laborables puede ser razonable cuando la oportunidad sigue activa. Úsalo para recordar el puesto o tema y facilitar que el reclutador cierre la conversación. Si no hay respuesta, continúa con tu búsqueda."
+            ],
+            "bullets": [
+              "No envíes varios mensajes de 'solo dando seguimiento' sin contexto nuevo.",
+              "Haz que el segundo mensaje sea más corto que el primero.",
+              "Detente después de un seguimiento razonable en vez de aumentar la frecuencia."
+            ]
+          },
+          {
+            "heading": "Errores frecuentes al escribir a reclutadores",
+            "paragraphs": [
+              "El error más común es centrar el mensaje únicamente en tu necesidad y no en la información que el reclutador necesita para evaluar tu encaje. Primero debe entender qué tipo de candidato eres y dónde podrías aportar.",
+              "Otro error es intentar sonar excepcional mediante afirmaciones exageradas. Frases como 'soy el candidato perfecto' o 'garantizo transformar su organización' son difíciles de sostener y normalmente reducen credibilidad."
+            ],
+            "bullets": [
+              "Enviar el mismo mensaje genérico a reclutadores de especialidades no relacionadas.",
+              "Pedir una referencia antes de establecer un contexto profesional.",
+              "Escribir varios párrafos largos que duplican el CV.",
+              "Usar urgencia o culpa para forzar una respuesta.",
+              "Dejar nombres de empresas, puestos o placeholders de otro mensaje."
+            ]
+          },
+          {
+            "heading": "Checklist final para contactar a un reclutador",
+            "paragraphs": [
+              "Antes de enviar, lee el mensaje desde la perspectiva del reclutador. En pocos segundos debe quedar claro quién eres, por qué lo contactas, qué tipo de oportunidad te interesa y qué respuesta te ayudaría."
+            ],
+            "bullets": [
+              "El reclutador y el puesto objetivo tienen relación real.",
+              "La apertura explica por qué estás iniciando el contacto.",
+              "Tu experiencia queda resumida en una o dos frases específicas.",
+              "El mensaje incluye una sola llamada a la acción razonable.",
+              "No contiene afirmaciones exageradas ni datos personales innecesarios.",
+              "La versión final se siente individual y no como una plantilla masiva."
+            ]
+          }
+        ],
+        "example": {
+          "heading": "Ejemplo: mensaje en LinkedIn para posiciones de QA",
+          "context": "Perfil del candidato: analista de QA y aplicaciones con experiencia en pruebas funcionales, Postman, SQL, análisis de incidencias y aplicaciones empresariales. Objetivo: QA Analyst o Application QA.",
+          "text": "Hola Maya:\n\nVi que trabajas con posiciones de QA y entrega de software. Actualmente trabajo en QA de aplicaciones, donde realizo pruebas funcionales, validación de APIs con Postman, investigación con SQL y análisis de incidencias en producción.\n\nEstoy explorando oportunidades de QA Analyst donde esta combinación de testing y soporte de aplicaciones pueda ser relevante. Si actualmente manejas posiciones en esta área, con gusto puedo compartir mi CV o ampliar cualquier detalle sobre mi experiencia.\n\nGracias por tu tiempo.",
+          "whyItWorks": [
+            "Explica por qué se contactó a esa reclutadora en particular.",
+            "Resume experiencia relevante sin copiar un CV completo.",
+            "Define claramente el tipo de posición buscada.",
+            "Propone un siguiente paso sencillo sin exigir una referencia o entrevista."
+          ]
+        },
+        "faq": [
+          {
+            "question": "¿Qué tan largo debe ser un mensaje a un reclutador en LinkedIn?",
+            "answer": "Debe ser lo suficientemente breve para revisarse rápido. Unos pocos párrafos cortos suelen bastar para explicar el contexto, tu encaje y un siguiente paso claro."
+          },
+          {
+            "question": "¿Debo adjuntar mi CV en el primer mensaje?",
+            "answer": "Solo cuando el contexto y la plataforma lo hagan apropiado. En muchos casos es más limpio preguntar si desea recibirlo o dirigir primero al reclutador a tu perfil completo de LinkedIn."
+          },
+          {
+            "question": "¿Puedo escribir a un reclutador aunque no haya una vacante publicada?",
+            "answer": "Sí, cuando realmente trabaja en tu área y tienes una razón profesional clara para presentarte. No supongas que existe una vacante inmediata; plantea el mensaje como una introducción."
+          },
+          {
+            "question": "¿A cuántos reclutadores debo escribir?",
+            "answer": "No existe un número universal útil. Prioriza a quienes trabajen con tu tipo de rol, industria, ubicación o habilidades en vez de enviar el mismo mensaje a una lista extensa sin relación."
+          },
+          {
+            "question": "¿Qué hago si el reclutador no responde?",
+            "answer": "Puede ser razonable enviar un seguimiento breve después de varios días laborables. Si tampoco responde, continúa con otras oportunidades en lugar de enviar recordatorios repetidos."
+          },
+          {
+            "question": "¿Debo pedir directamente una referencia?",
+            "answer": "Normalmente no en un primer contacto frío. Primero establece relevancia y contexto. Una solicitud de referencia es más apropiada cuando ya existe relación o cuando el reclutador indicó que tu perfil encaja."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "salary-negotiation-email",
+    "paths": {
+      "en": "/en/guides/how-to-negotiate-salary-by-email",
+      "es": "/es/guias/como-negociar-salario-por-correo"
+    },
+    "translations": {
+      "en": {
+        "title": "How to Negotiate Salary by Email Without Sounding Confrontational",
+        "seoTitle": "How to Negotiate Salary by Email: Structure, Examples and Checklist | ApplyKit",
+        "seoDescription": "Learn how to negotiate salary by email after a job offer, how to frame your request, what evidence to use, and what mistakes to avoid.",
+        "eyebrow": "Salary negotiation guide",
+        "summary": "A salary negotiation email should confirm your interest in the role, explain the compensation point you want to discuss, support the request with relevant context, and make it easy for the employer to respond. This guide shows how to write that message without turning a professional discussion into a confrontation.",
+        "sections": [
+          {
+            "heading": "Negotiate after you understand the offer",
+            "paragraphs": [
+              "Before writing a counteroffer, make sure you understand what has actually been offered. Salary is only one part of compensation. Depending on the employer, the package may also include a bonus, commission, health coverage, retirement contributions, paid time off, remote-work flexibility, training, equity, or other benefits. You do not need to negotiate every component, but you should avoid reacting to a single number without understanding the rest of the package.",
+              "It is also useful to confirm whether the stated salary is fixed, a range, or an initial offer. Some employers expect a discussion while others use standardized compensation bands. A clear email begins from the facts in the written offer rather than assumptions about how much flexibility the company has."
+            ]
+          },
+          {
+            "heading": "Start by confirming interest in the role",
+            "paragraphs": [
+              "A negotiation email should not make the employer wonder whether you still want the job. Open by thanking them for the offer and confirming genuine interest in the position. This creates the correct frame: you are discussing one part of an offer you otherwise take seriously.",
+              "Avoid excessive enthusiasm that sounds artificial, but do not jump immediately into a demand. One or two sentences are enough to acknowledge the opportunity and transition into compensation."
+            ],
+            "bullets": [
+              "Thank the employer for the offer.",
+              "Name the role so the message is easy to identify.",
+              "State that you remain interested before discussing compensation.",
+              "Keep the opening concise so the purpose of the email stays clear."
+            ]
+          },
+          {
+            "heading": "Ask for a specific, defensible adjustment",
+            "paragraphs": [
+              "A vague request such as 'Can you do better?' puts the burden on the employer and does not explain what outcome you are seeking. When you have a reasonable target, state it clearly as a figure or range. Your request should be something you can explain using the role, your relevant experience, responsibilities, or reliable market information.",
+              "A range can be useful when you want to signal flexibility, but it should still be realistic. Do not choose a number simply because it is higher than the offer. The stronger approach is to identify the compensation level at which you would feel comfortable accepting and then explain why that request is connected to the position."
+            ]
+          },
+          {
+            "heading": "Use evidence that is relevant to this role",
+            "paragraphs": [
+              "The best support for a salary request is not a list of unrelated accomplishments. Focus on evidence that helps the employer understand why your background may justify a different level of compensation. That can include years of directly relevant experience, scarce technical skills, responsibility for systems or teams, domain knowledge, certifications that matter to the job, or a strong match with difficult requirements in the vacancy.",
+              "You can also reference credible compensation research, but avoid presenting a single online salary estimate as an unquestionable fact. Job titles vary significantly by location, company size, industry, seniority, and scope. Use market information as context, not as a threat."
+            ],
+            "bullets": [
+              "Prioritize experience that maps directly to the responsibilities of the offer.",
+              "Mention specialized skills only when they are relevant to the employer's needs.",
+              "Do not invent competing offers, salary history, or market data.",
+              "Keep the explanation shorter than the request itself."
+            ]
+          },
+          {
+            "heading": "Keep the tone collaborative",
+            "paragraphs": [
+              "Negotiation is a professional conversation, not a test of who can apply more pressure. Phrases such as 'I would like to discuss,' 'would there be flexibility,' and 'I would be comfortable moving forward at' communicate the request without sounding passive or aggressive.",
+              "Avoid ultimatums unless you truly have a firm decision boundary and are prepared to decline the offer. Threats, comparisons with other employees, or language implying that the employer is being unfair usually make the discussion harder rather than stronger."
+            ]
+          },
+          {
+            "heading": "Know what to do when salary cannot move",
+            "paragraphs": [
+              "An employer may say that the base salary is fixed. That does not automatically end the conversation. If the role still interests you, you can ask whether another part of the package has flexibility, such as a signing bonus, review timeline, additional paid time off, remote-work arrangement, training budget, or another benefit that matters to you.",
+              "Do not treat benefits as interchangeable without considering their real value to you. A future salary review, for example, is only useful when the timing and conditions are clear. Ask questions before assuming that a non-salary alternative compensates for a lower base salary."
+            ]
+          },
+          {
+            "heading": "Common salary negotiation email mistakes",
+            "paragraphs": [
+              "Many weak negotiation emails fail because they either provide no reasoning or provide far too much. A long defense of your entire career can sound anxious, while a one-line demand can sound arbitrary. The goal is a short, evidence-based business message."
+            ],
+            "bullets": [
+              "Negotiating before receiving enough details about the offer.",
+              "Using personal expenses as the main justification for a higher salary.",
+              "Claiming another offer that does not exist.",
+              "Sending a large list of demands in the first response.",
+              "Using a confrontational subject line or threatening to walk away.",
+              "Accepting the offer in writing and then reopening compensation without a meaningful new reason."
+            ]
+          },
+          {
+            "heading": "Final salary negotiation checklist",
+            "paragraphs": [
+              "Before sending, read the email as if you were the hiring manager. The message should make your request understandable in less than a minute and leave a clear path to a response."
+            ],
+            "bullets": [
+              "You have confirmed your interest in the role.",
+              "The compensation figure or range is stated clearly.",
+              "Your reasoning is tied to the role and your real experience.",
+              "No achievements, competing offers, or salary data have been invented.",
+              "The tone is professional and collaborative.",
+              "You know what you will do if the employer accepts, counters, or says the offer is final."
+            ]
+          }
+        ],
+        "example": {
+          "heading": "Example: negotiating a job offer by email",
+          "context": "Scenario: a candidate receives an offer for a Business Intelligence Analyst role at USD 68,000 and wants to discuss a range of USD 74,000–78,000 based on directly relevant reporting, SQL, Power BI, and data-quality experience.",
+          "text": "Subject: Business Intelligence Analyst offer\n\nDear Hiring Team,\n\nThank you for offering me the Business Intelligence Analyst position. I am very interested in the role and appreciate the opportunity to join the team.\n\nBefore I confirm, I would like to discuss the base salary. Based on the scope of the position and my hands-on experience with Power BI, SQL, Power Query, data validation, and production reporting, I would be more comfortable with a base salary in the USD 74,000 to USD 78,000 range.\n\nWould there be flexibility to move the offer closer to that range? I remain enthusiastic about the position and would be glad to discuss the compensation package further.\n\nThank you for your consideration.\n\nBest regards,\nJordan Rivera",
+          "whyItWorks": [
+            "It confirms interest before raising the compensation question.",
+            "It states a specific range instead of asking the employer to guess.",
+            "The justification is connected to relevant experience rather than personal expenses.",
+            "It invites discussion and leaves room for a counteroffer."
+          ]
+        },
+        "faq": [
+          {
+            "question": "Should I negotiate salary by email or phone?",
+            "answer": "Either can work. Email is useful when you want a clear written request and time to choose your wording. A phone call can be faster when the employer prefers live discussion. Follow the communication style already used in the hiring process when possible."
+          },
+          {
+            "question": "Should I give a specific salary number?",
+            "answer": "A specific figure or reasonable range is usually more useful than a vague request when you have enough information to support it. Choose a target you can explain and would genuinely be willing to accept."
+          },
+          {
+            "question": "Can negotiating cause an employer to withdraw the offer?",
+            "answer": "Any negotiation involves some uncertainty, so communicate professionally and avoid assumptions about how a specific employer will react. A respectful request is different from an ultimatum, but no template can guarantee an outcome."
+          },
+          {
+            "question": "Should I mention another job offer?",
+            "answer": "Only when another offer is real and relevant to your decision timeline. Do not invent competing offers as leverage."
+          },
+          {
+            "question": "What if the employer says the salary is final?",
+            "answer": "You can decide whether the overall package still works for you. When appropriate, you may ask whether another component of compensation has flexibility, but avoid repeatedly reopening the same salary request."
+          },
+          {
+            "question": "Should I explain my rent, debt, or personal expenses?",
+            "answer": "Personal expenses are generally not the strongest basis for a compensation discussion. Focus on the role, your relevant qualifications, responsibilities, and credible market context."
+          }
+        ]
+      },
+      "es": {
+        "title": "Cómo negociar salario por correo sin sonar confrontativo",
+        "seoTitle": "Cómo negociar salario por correo: estructura, ejemplos y checklist | ApplyKit",
+        "seoDescription": "Aprende a negociar salario por correo después de una oferta laboral, cómo plantear la solicitud, qué evidencia usar y qué errores evitar.",
+        "eyebrow": "Guía de negociación salarial",
+        "summary": "Un correo de negociación salarial debe confirmar tu interés en la posición, explicar qué aspecto de la compensación quieres conversar, respaldar la solicitud con contexto relevante y facilitar una respuesta del empleador. Esta guía muestra cómo redactarlo sin convertir una conversación profesional en una confrontación.",
+        "sections": [
+          {
+            "heading": "Negocia después de entender la oferta",
+            "paragraphs": [
+              "Antes de redactar una contraoferta, asegúrate de comprender qué te han ofrecido realmente. El salario es solo una parte de la compensación. Según la empresa, el paquete también puede incluir bonos, comisiones, seguro médico, aportes de retiro, vacaciones, flexibilidad remota, formación, acciones u otros beneficios. No necesitas negociar cada elemento, pero conviene evitar reaccionar a una sola cifra sin conocer el resto del paquete.",
+              "También es útil confirmar si el salario indicado es fijo, un rango o una oferta inicial. Algunas empresas esperan una conversación y otras trabajan con bandas de compensación estandarizadas. Un correo claro parte de los datos de la oferta escrita y no de suposiciones sobre cuánto margen tiene la empresa."
+            ]
+          },
+          {
+            "heading": "Comienza confirmando tu interés en la posición",
+            "paragraphs": [
+              "Un correo de negociación no debe hacer que la empresa dude de si todavía quieres el puesto. Comienza agradeciendo la oferta y confirmando tu interés real. Esto establece el marco correcto: estás conversando sobre una parte de una oportunidad que sigues tomando en serio.",
+              "Evita un entusiasmo exagerado que suene artificial, pero tampoco saltes directamente a una exigencia. Una o dos frases son suficientes para reconocer la oportunidad y pasar al tema de compensación."
+            ],
+            "bullets": [
+              "Agradece la oferta.",
+              "Menciona la posición para que el correo sea fácil de identificar.",
+              "Confirma que sigues interesado antes de hablar de compensación.",
+              "Mantén la apertura breve para que el propósito del mensaje siga claro."
+            ]
+          },
+          {
+            "heading": "Pide un ajuste específico y defendible",
+            "paragraphs": [
+              "Una solicitud vaga como '¿pueden mejorar la oferta?' deja todo el trabajo al empleador y no explica qué resultado buscas. Cuando tengas un objetivo razonable, exprésalo con claridad mediante una cifra o rango. La petición debe ser algo que puedas explicar usando el puesto, tu experiencia relevante, las responsabilidades o información de mercado confiable.",
+              "Un rango puede ser útil para mostrar flexibilidad, pero debe seguir siendo realista. No elijas una cifra únicamente porque sea superior a la oferta. El enfoque más sólido es identificar el nivel de compensación con el que te sentirías cómodo aceptando y explicar por qué se relaciona con la posición."
+            ]
+          },
+          {
+            "heading": "Usa evidencia relevante para esa posición",
+            "paragraphs": [
+              "El mejor respaldo para una solicitud salarial no es una lista de logros sin relación. Concéntrate en información que ayude a la empresa a entender por qué tu perfil puede justificar otro nivel de compensación. Puede ser experiencia directamente relacionada, habilidades técnicas poco comunes, responsabilidad sobre sistemas o equipos, conocimiento del sector, certificaciones relevantes o una coincidencia fuerte con requisitos difíciles de cubrir.",
+              "También puedes mencionar investigación salarial confiable, pero evita presentar una sola estimación de internet como una verdad incuestionable. Los títulos de puesto cambian mucho según ubicación, tamaño de empresa, industria, seniority y alcance. Usa el mercado como contexto, no como amenaza."
+            ],
+            "bullets": [
+              "Prioriza experiencia que se conecte directamente con las responsabilidades de la oferta.",
+              "Menciona habilidades especializadas solo cuando sean relevantes para las necesidades de la empresa.",
+              "No inventes otras ofertas, historial salarial ni datos de mercado.",
+              "Mantén la explicación más breve que la solicitud principal."
+            ]
+          },
+          {
+            "heading": "Mantén un tono colaborativo",
+            "paragraphs": [
+              "Negociar es una conversación profesional, no una prueba para ver quién ejerce más presión. Frases como 'me gustaría conversar', '¿existiría flexibilidad?' o 'me sentiría cómodo avanzando con' comunican la solicitud sin sonar pasivo ni agresivo.",
+              "Evita ultimátums salvo que realmente tengas un límite firme y estés preparado para rechazar la oferta. Amenazas, comparaciones con otros empleados o lenguaje que implique que la empresa está actuando de forma injusta normalmente dificultan la conversación."
+            ]
+          },
+          {
+            "heading": "Qué hacer cuando el salario no puede cambiar",
+            "paragraphs": [
+              "La empresa puede indicar que el salario base es fijo. Eso no necesariamente termina la conversación. Si la posición sigue interesándote, puedes preguntar si existe flexibilidad en otro componente del paquete, como bono de firma, fecha de revisión, días libres adicionales, modalidad remota, presupuesto de formación u otro beneficio importante para ti.",
+              "No trates todos los beneficios como equivalentes sin valorar lo que realmente representan. Una futura revisión salarial, por ejemplo, solo es útil cuando el plazo y las condiciones están claros. Haz preguntas antes de asumir que una alternativa compensa un salario base inferior."
+            ]
+          },
+          {
+            "heading": "Errores frecuentes al negociar salario por correo",
+            "paragraphs": [
+              "Muchos correos débiles fallan porque no ofrecen ninguna razón o porque intentan justificar demasiado. Una defensa larga de toda tu carrera puede sonar insegura, mientras que una exigencia de una sola línea puede parecer arbitraria. La meta es un mensaje empresarial breve y basado en evidencia."
+            ],
+            "bullets": [
+              "Negociar antes de conocer suficientes detalles de la oferta.",
+              "Usar gastos personales como argumento principal para un salario mayor.",
+              "Afirmar que existe otra oferta cuando no es cierto.",
+              "Enviar una lista extensa de demandas en la primera respuesta.",
+              "Usar un asunto confrontativo o amenazar con retirarte.",
+              "Aceptar la oferta por escrito y después reabrir la compensación sin una razón nueva importante."
+            ]
+          },
+          {
+            "heading": "Checklist final para negociar salario",
+            "paragraphs": [
+              "Antes de enviar, lee el correo como si fueras la persona responsable de contratación. La solicitud debe entenderse en menos de un minuto y dejar un camino claro para responder."
+            ],
+            "bullets": [
+              "Has confirmado tu interés en la posición.",
+              "La cifra o rango de compensación aparece claramente.",
+              "Tu argumento está relacionado con el puesto y tu experiencia real.",
+              "No has inventado logros, ofertas de terceros ni datos salariales.",
+              "El tono es profesional y colaborativo.",
+              "Sabes qué harás si la empresa acepta, hace una contraoferta o indica que la oferta es final."
+            ]
+          }
+        ],
+        "example": {
+          "heading": "Ejemplo: negociar una oferta laboral por correo",
+          "context": "Escenario: una persona recibe una oferta de USD 68,000 para Business Intelligence Analyst y quiere conversar sobre un rango de USD 74,000–78,000 por su experiencia directa en reportes, SQL, Power BI y calidad de datos.",
+          "text": "Asunto: Oferta para Business Intelligence Analyst\n\nEstimado equipo de reclutamiento:\n\nGracias por ofrecerme la posición de Business Intelligence Analyst. Estoy muy interesado en la oportunidad y agradezco la posibilidad de formar parte del equipo.\n\nAntes de confirmar, me gustaría conversar sobre el salario base. Tomando en cuenta el alcance de la posición y mi experiencia práctica con Power BI, SQL, Power Query, validación de datos y reportes en producción, me sentiría más cómodo con un salario base dentro del rango de USD 74,000 a USD 78,000.\n\n¿Existiría flexibilidad para acercar la oferta a ese rango? Mantengo mucho interés en la posición y con gusto puedo conversar sobre el paquete de compensación.\n\nGracias por su consideración.\n\nAtentamente,\nJordan Rivera",
+          "whyItWorks": [
+            "Confirma el interés antes de plantear el tema salarial.",
+            "Presenta un rango específico en lugar de obligar a la empresa a adivinar.",
+            "La justificación se conecta con experiencia relevante y no con gastos personales.",
+            "Invita a conversar y deja espacio para una contraoferta."
+          ]
+        },
+        "faq": [
+          {
+            "question": "¿Es mejor negociar salario por correo o por llamada?",
+            "answer": "Ambas opciones pueden funcionar. El correo es útil cuando quieres dejar una solicitud clara por escrito y elegir bien las palabras. Una llamada puede ser más rápida cuando la empresa prefiere conversar en vivo. Cuando sea posible, sigue el estilo de comunicación usado durante el proceso de contratación."
+          },
+          {
+            "question": "¿Debo indicar una cifra salarial específica?",
+            "answer": "Una cifra o rango razonable suele ser más útil que una solicitud vaga cuando tienes suficiente información para respaldarla. Elige un objetivo que puedas explicar y que realmente estarías dispuesto a aceptar."
+          },
+          {
+            "question": "¿Negociar puede hacer que retiren la oferta?",
+            "answer": "Toda negociación tiene cierto grado de incertidumbre, por lo que conviene comunicarse de forma profesional y no asumir cómo reaccionará una empresa específica. Una solicitud respetuosa es distinta de un ultimátum, pero ninguna plantilla puede garantizar un resultado."
+          },
+          {
+            "question": "¿Debo mencionar otra oferta de trabajo?",
+            "answer": "Solo cuando esa oferta sea real y relevante para tu plazo de decisión. No inventes ofertas de terceros para crear presión."
+          },
+          {
+            "question": "¿Qué hago si dicen que el salario es final?",
+            "answer": "Puedes decidir si el paquete completo sigue funcionando para ti. Cuando tenga sentido, puedes preguntar si otro componente de compensación tiene flexibilidad, pero evita reabrir repetidamente la misma solicitud salarial."
+          },
+          {
+            "question": "¿Debo explicar mi alquiler, deudas o gastos personales?",
+            "answer": "Los gastos personales normalmente no son el argumento más sólido para una conversación de compensación. Enfócate en la posición, tus cualificaciones relevantes, responsabilidades y contexto de mercado confiable."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "resignation-letter",
+    "paths": {
+      "en": "/en/guides/how-to-write-a-resignation-letter",
+      "es": "/es/guias/como-escribir-carta-renuncia"
+    },
+    "translations": {
+      "en": {
+        "title": "How to Write a Professional Resignation Letter Without Overexplaining",
+        "seoTitle": "How to Write a Resignation Letter: Structure, Example and Checklist | ApplyKit",
+        "seoDescription": "Learn how to write a clear resignation letter, choose an appropriate last working day, decide how much detail to include, and avoid common mistakes.",
+        "eyebrow": "Resignation letter guide",
+        "summary": "A resignation letter is usually most effective when it documents a decision clearly, confirms the intended last working day, and keeps the tone professional. It does not need to explain every frustration, defend your decision, or summarize your entire experience with the employer. This guide shows how to write a concise resignation letter while leaving room for a respectful transition.",
+        "sections": [
+          {
+            "heading": "Understand what the resignation letter is for",
+            "paragraphs": [
+              "A resignation letter is a formal record that you are ending your employment. Its main job is to communicate the decision clearly and provide the practical information the employer needs, especially your intended final working day. It is different from a conversation with your manager, an exit interview, or a detailed explanation of why you decided to leave.",
+              "For many employees, the strongest letter is short because the important facts are simple: you are resigning, you are identifying the position or employer, and you are stating when you expect your employment to end. Additional detail should have a clear purpose rather than being included because a resignation feels emotionally significant."
+            ]
+          },
+          {
+            "heading": "Confirm your notice obligations before choosing a date",
+            "paragraphs": [
+              "Before writing a final date into the letter, review the employment contract, workplace policies, collective agreements if applicable, and any local requirements that may affect notice. Notice rules are not the same in every country, state, industry, or employment arrangement, so a generic template should not be treated as legal advice about how much notice you must provide.",
+              "If you are uncertain about a contractual or legal requirement, resolve that question before sending a letter that commits to a date. Once the practical requirement is clear, state the intended last working day unambiguously so there is less room for confusion about whether the date refers to the day you give notice or the day employment ends."
+            ],
+            "bullets": [
+              "Check your employment agreement and current company policy.",
+              "Distinguish the notice date from the final working day.",
+              "Consider approved leave, scheduled holidays, or handover commitments that could affect the transition.",
+              "Seek appropriate professional guidance when a contract, dispute, immigration status, benefits issue, or local law makes the situation unclear."
+            ]
+          },
+          {
+            "heading": "Use a direct opening",
+            "paragraphs": [
+              "The first paragraph should make the decision unmistakable. Phrases such as 'Please accept this letter as formal notice of my resignation' are common because they state the purpose without creating unnecessary ambiguity. You can also name your position and company when that helps make the record clear.",
+              "Avoid openings that sound tentative if the decision has already been made. A resignation letter is not the best place to write that you are 'thinking about leaving' or that you 'may resign' unless you are intentionally starting a separate discussion rather than giving formal notice."
+            ]
+          },
+          {
+            "heading": "Decide how much reason to include",
+            "paragraphs": [
+              "You usually do not need to provide a detailed reason for resigning. A short neutral statement such as pursuing another opportunity, personal reasons, relocation, study, or a career change may be enough when you want to include context. It is also reasonable to omit the reason and keep the letter focused on notice and transition.",
+              "Long explanations can create problems when they introduce accusations, confidential information, emotional language, or claims that are better handled through another process. If there is a serious workplace concern that needs to be documented, consider whether a resignation letter is the correct channel and whether you need qualified advice before making legal or factual allegations."
+            ],
+            "bullets": [
+              "Include a reason only when it helps the communication.",
+              "Keep optional explanations factual and brief.",
+              "Do not invent a reason simply to make the letter sound more complete.",
+              "Separate a formal complaint or legal issue from a routine resignation template when appropriate."
+            ]
+          },
+          {
+            "heading": "Keep appreciation genuine rather than exaggerated",
+            "paragraphs": [
+              "A brief expression of appreciation can help maintain a professional tone, especially when you had a positive experience or learned useful skills. It does not need to sound sentimental. A simple sentence thanking the employer for the opportunity or experience is enough.",
+              "When the relationship has been difficult, you do not have to write praise you do not mean. Neutral professionalism is better than exaggerated gratitude. You can acknowledge the opportunity to have worked with the organization without making statements that do not reflect your experience."
+            ]
+          },
+          {
+            "heading": "Mention transition support carefully",
+            "paragraphs": [
+              "It can be useful to say that you will support a reasonable handover during the remaining period. That may include documenting recurring tasks, identifying open items, organizing files, or explaining responsibilities to another team member. This shows professionalism without promising work that may not be realistic.",
+              "Avoid open-ended commitments such as promising to remain available indefinitely after your employment ends. If the employer needs post-employment assistance, access, consulting, or other support, those arrangements should be discussed separately and clearly rather than assumed from a polite sentence in the resignation letter."
+            ]
+          },
+          {
+            "heading": "Handle difficult departures with restraint",
+            "paragraphs": [
+              "A resignation can follow burnout, conflict, disappointment, or a poor management experience. Even then, the resignation letter normally benefits from being factual. Writing while angry can produce statements you would not choose after the situation has cooled down.",
+              "Before sending, remove insults, sarcasm, threats, speculation about colleagues, confidential business information, and emotional commentary that is not necessary to communicate the resignation. You can still raise legitimate issues through the appropriate process; the point is to avoid turning a basic employment record into an uncontrolled argument."
+            ],
+            "bullets": [
+              "Do not use the letter to attack a manager or coworker.",
+              "Do not include confidential information from the employer.",
+              "Avoid threats about reviews, social media, or future action.",
+              "Keep statements factual when the departure involves an unresolved dispute."
+            ]
+          },
+          {
+            "heading": "Common resignation letter mistakes",
+            "paragraphs": [
+              "Most resignation letters fail because they are unclear, overly emotional, or contain unnecessary commitments. A polished template cannot compensate for an incorrect last working day or an explanation that creates confusion about your intentions."
+            ],
+            "bullets": [
+              "Leaving the final working day unclear.",
+              "Assuming a universal notice period without checking the actual employment arrangement.",
+              "Writing several paragraphs about everything that went wrong at work.",
+              "Using the letter to negotiate a counteroffer after already presenting the resignation as final.",
+              "Promising unlimited transition help after the employment relationship ends.",
+              "Sending the letter without checking names, dates, position, and company details."
+            ]
+          },
+          {
+            "heading": "Final resignation letter checklist",
+            "paragraphs": [
+              "Read the final version as an employment record rather than a personal essay. Someone who was not part of your conversations should still be able to understand the decision and the intended timing."
+            ],
+            "bullets": [
+              "The resignation is stated directly.",
+              "The intended last working day is clear and has been checked against applicable obligations.",
+              "Any reason included is optional, truthful, and concise.",
+              "The tone remains professional even if the circumstances are difficult.",
+              "Transition language does not promise more than you intend to provide.",
+              "Names, dates, job title, and company information are correct.",
+              "You have kept a copy of the final communication when appropriate."
+            ]
+          }
+        ],
+        "example": {
+          "heading": "Example: concise resignation letter with a transition offer",
+          "context": "Scenario: a Systems Analyst has decided to leave for a new opportunity, has already confirmed the appropriate notice period, and intends for August 28, 2026 to be the final working day.",
+          "text": "Dear Manager,\n\nPlease accept this letter as formal notice of my resignation from my position as Systems Analyst at Northbridge Services. My final working day will be August 28, 2026.\n\nI appreciate the experience and opportunities I have had during my time with the company. During my remaining time, I will work to document open items and support a reasonable handover of my current responsibilities.\n\nThank you for the opportunity to be part of the team.\n\nSincerely,\nJordan Rivera",
+          "whyItWorks": [
+            "It states the resignation immediately.",
+            "The final working day is explicit rather than implied.",
+            "It keeps appreciation professional without overexplaining the reason for leaving.",
+            "The transition offer is reasonable and does not create an indefinite commitment."
+          ]
+        },
+        "faq": [
+          {
+            "question": "Do I have to explain why I am resigning?",
+            "answer": "Not always. In many routine situations, the letter can simply communicate the resignation and final working day. Whether additional information is required can depend on your employment arrangement, so check any applicable contract or policy."
+          },
+          {
+            "question": "How much notice should I give?",
+            "answer": "There is no universal notice period that applies to every worker. Check your employment contract, workplace policy, collective agreement if relevant, and local requirements before choosing the final working day."
+          },
+          {
+            "question": "Should I mention a new employer in my resignation letter?",
+            "answer": "Usually you do not need to. You can say that you are pursuing another opportunity when you want to provide context, but you generally do not need to identify the new employer in a routine resignation letter."
+          },
+          {
+            "question": "Can I write a resignation letter when I am leaving because of a conflict?",
+            "answer": "Yes, but keep the resignation itself factual. When there are serious allegations, legal questions, discrimination, unpaid compensation, safety concerns, or another dispute, consider whether a separate reporting process or qualified advice is appropriate."
+          },
+          {
+            "question": "Should I offer to train my replacement?",
+            "answer": "You can offer reasonable transition support during your remaining employment when appropriate. Avoid promising unlimited availability or work after your employment ends unless a separate arrangement is agreed."
+          },
+          {
+            "question": "Can I withdraw a resignation after sending it?",
+            "answer": "That depends on the employer, the employment arrangement, and applicable rules. Do not assume a resignation can automatically be withdrawn. If your decision changes, discuss it with the employer promptly and seek appropriate guidance when necessary."
+          }
+        ]
+      },
+      "es": {
+        "title": "Cómo escribir una carta de renuncia profesional sin explicar de más",
+        "seoTitle": "Cómo escribir una carta de renuncia: estructura, ejemplo y checklist | ApplyKit",
+        "seoDescription": "Aprende a escribir una carta de renuncia clara, definir el último día laboral, decidir cuánto explicar y evitar errores frecuentes.",
+        "eyebrow": "Guía de carta de renuncia",
+        "summary": "Una carta de renuncia suele funcionar mejor cuando documenta la decisión con claridad, confirma el último día laboral previsto y mantiene un tono profesional. No necesita explicar cada frustración, defender tu decisión ni resumir toda tu experiencia con la empresa. Esta guía muestra cómo redactarla de forma concisa y dejar espacio para una transición respetuosa.",
+        "sections": [
+          {
+            "heading": "Entiende para qué sirve la carta de renuncia",
+            "paragraphs": [
+              "La carta de renuncia es un registro formal de que estás terminando la relación laboral. Su función principal es comunicar la decisión claramente y aportar la información práctica que la empresa necesita, especialmente el último día de trabajo previsto. No es lo mismo que una conversación con tu supervisor, una entrevista de salida o una explicación detallada de por qué decidiste irte.",
+              "Para muchas personas, la carta más sólida es breve porque los hechos importantes son simples: renuncias, identificas tu posición o empresa y señalas cuándo esperas terminar. Cualquier detalle adicional debe tener un propósito claro y no incluirse solamente porque una renuncia sea una decisión emocionalmente importante."
+            ]
+          },
+          {
+            "heading": "Confirma tus obligaciones de aviso antes de elegir una fecha",
+            "paragraphs": [
+              "Antes de escribir una fecha final, revisa el contrato de trabajo, las políticas vigentes, convenios colectivos cuando correspondan y cualquier requisito local que pueda afectar el aviso. Las reglas no son iguales en todos los países, regiones, industrias ni modalidades laborales, por lo que una plantilla general no debe interpretarse como asesoría legal sobre cuánto aviso debes dar.",
+              "Cuando exista duda sobre una obligación contractual o legal, resuélvela antes de enviar una carta que comprometa una fecha. Una vez tengas claro el requisito práctico, indica el último día laboral de forma inequívoca para reducir la posibilidad de confundir la fecha de entrega de la renuncia con la fecha en que termina el empleo."
+            ],
+            "bullets": [
+              "Revisa tu contrato y las políticas actuales de la empresa.",
+              "Diferencia la fecha de aviso del último día laboral.",
+              "Considera vacaciones aprobadas, feriados o compromisos de entrega que puedan afectar la transición.",
+              "Busca orientación profesional adecuada cuando un contrato, disputa, estatus migratorio, beneficio o norma local vuelva la situación poco clara."
+            ]
+          },
+          {
+            "heading": "Usa una apertura directa",
+            "paragraphs": [
+              "El primer párrafo debe hacer que la decisión sea inequívoca. Frases como 'Por medio de la presente presento formalmente mi renuncia' son comunes porque expresan el propósito sin crear ambigüedad innecesaria. También puedes mencionar tu cargo y empresa cuando ayude a que el registro quede claro.",
+              "Evita aperturas que suenen tentativas cuando la decisión ya está tomada. Una carta de renuncia no es el mejor lugar para decir que 'estás pensando en irte' o que 'quizás renuncies', salvo que deliberadamente estés iniciando una conversación distinta y todavía no entregando una renuncia formal."
+            ]
+          },
+          {
+            "heading": "Decide cuánto explicar sobre el motivo",
+            "paragraphs": [
+              "Normalmente no necesitas ofrecer una explicación extensa. Una frase neutral sobre otra oportunidad, razones personales, mudanza, estudios o cambio profesional puede ser suficiente cuando deseas dar contexto. También es válido omitir el motivo y mantener la carta centrada en el aviso y la transición.",
+              "Las explicaciones largas pueden generar problemas cuando introducen acusaciones, información confidencial, lenguaje emocional o afirmaciones que deberían manejarse mediante otro proceso. Cuando existe un problema serio que necesitas documentar, considera si la carta de renuncia es el canal correcto y si necesitas orientación cualificada antes de hacer alegaciones legales o fácticas."
+            ],
+            "bullets": [
+              "Incluye un motivo solo cuando mejore la comunicación.",
+              "Mantén cualquier explicación opcional breve y basada en hechos.",
+              "No inventes una razón solo para que la carta parezca más completa.",
+              "Separa una queja formal o un asunto legal de una plantilla rutinaria de renuncia cuando corresponda."
+            ]
+          },
+          {
+            "heading": "Agradece de forma genuina y no exagerada",
+            "paragraphs": [
+              "Una breve expresión de agradecimiento puede ayudar a mantener un tono profesional, especialmente cuando tu experiencia fue positiva o desarrollaste habilidades útiles. No tiene que sonar sentimental. Una frase agradeciendo la oportunidad o la experiencia suele ser suficiente.",
+              "Cuando la relación haya sido difícil, no tienes que escribir elogios que no sientas. La neutralidad profesional es mejor que un agradecimiento exagerado. Puedes reconocer la oportunidad de haber trabajado con la organización sin hacer afirmaciones que no representen tu experiencia."
+            ]
+          },
+          {
+            "heading": "Menciona el apoyo a la transición con cuidado",
+            "paragraphs": [
+              "Puede ser útil indicar que apoyarás una entrega razonable durante el tiempo restante. Esto puede incluir documentar tareas recurrentes, identificar asuntos abiertos, organizar archivos o explicar responsabilidades a otro integrante del equipo. Demuestra profesionalidad sin prometer trabajo que quizá no sea realista.",
+              "Evita compromisos abiertos como prometer disponibilidad indefinida después de terminar el empleo. Si la empresa necesita asistencia, accesos, consultoría u otro apoyo posterior, esas condiciones deberían conversarse de forma separada y clara, no asumirse a partir de una frase cortés dentro de la carta."
+            ]
+          },
+          {
+            "heading": "Maneja las salidas difíciles con moderación",
+            "paragraphs": [
+              "Una renuncia puede ocurrir después de agotamiento, conflictos, decepciones o una mala experiencia de gestión. Incluso en esos casos, la carta normalmente se beneficia de mantenerse factual. Escribir mientras estás molesto puede producir frases que no elegirías después de que la situación se calme.",
+              "Antes de enviar, elimina insultos, sarcasmo, amenazas, especulaciones sobre compañeros, información confidencial de la empresa y comentarios emocionales que no sean necesarios para comunicar la renuncia. Puedes plantear problemas legítimos mediante el proceso adecuado; la idea es evitar convertir un registro laboral básico en una discusión sin control."
+            ],
+            "bullets": [
+              "No uses la carta para atacar a un supervisor o compañero.",
+              "No incluyas información confidencial de la empresa.",
+              "Evita amenazas relacionadas con reseñas, redes sociales o acciones futuras.",
+              "Mantén afirmaciones basadas en hechos cuando la salida incluya una disputa pendiente."
+            ]
+          },
+          {
+            "heading": "Errores frecuentes en una carta de renuncia",
+            "paragraphs": [
+              "La mayoría de los problemas aparecen cuando la carta es poco clara, demasiado emocional o contiene compromisos innecesarios. Una plantilla bien escrita no compensa un último día incorrecto ni una explicación que genere dudas sobre tus intenciones."
+            ],
+            "bullets": [
+              "Dejar poco claro el último día laboral.",
+              "Asumir un período universal de aviso sin revisar la relación laboral real.",
+              "Escribir varios párrafos sobre todo lo que salió mal en el trabajo.",
+              "Usar la carta para negociar una contraoferta después de presentar la renuncia como una decisión final.",
+              "Prometer apoyo ilimitado después de finalizar el empleo.",
+              "Enviar sin revisar nombres, fechas, cargo y datos de la empresa."
+            ]
+          },
+          {
+            "heading": "Checklist final para tu carta de renuncia",
+            "paragraphs": [
+              "Lee la versión final como un registro laboral y no como un ensayo personal. Alguien que no participó en tus conversaciones debería poder entender la decisión y el momento previsto para la salida."
+            ],
+            "bullets": [
+              "La renuncia se expresa directamente.",
+              "El último día laboral previsto está claro y fue revisado según las obligaciones aplicables.",
+              "Cualquier motivo incluido es opcional, verdadero y conciso.",
+              "El tono se mantiene profesional aunque las circunstancias sean difíciles.",
+              "El lenguaje de transición no promete más de lo que realmente deseas ofrecer.",
+              "Nombres, fechas, cargo y empresa son correctos.",
+              "Has conservado una copia de la comunicación final cuando corresponda."
+            ]
+          }
+        ],
+        "example": {
+          "heading": "Ejemplo: carta de renuncia breve con apoyo a la transición",
+          "context": "Escenario: un Analista de Sistemas ha decidido aceptar otra oportunidad, ya confirmó el período de aviso correspondiente y tendrá como último día laboral el 28 de agosto de 2026.",
+          "text": "A quien corresponda:\n\nPor medio de la presente, presento formalmente mi renuncia a mi posición de Analista de Sistemas en Northbridge Services. Mi último día laboral será el 28 de agosto de 2026.\n\nAgradezco la experiencia y las oportunidades recibidas durante mi tiempo en la empresa. Durante el período restante trabajaré para documentar los asuntos abiertos y apoyar una entrega razonable de mis responsabilidades actuales.\n\nGracias por la oportunidad de haber formado parte del equipo.\n\nAtentamente,\nJordan Rivera",
+          "whyItWorks": [
+            "Comunica la renuncia desde el inicio.",
+            "El último día laboral aparece de forma explícita y no implícita.",
+            "Mantiene un agradecimiento profesional sin explicar de más el motivo de salida.",
+            "La oferta de transición es razonable y no crea un compromiso indefinido."
+          ]
+        },
+        "faq": [
+          {
+            "question": "¿Tengo que explicar por qué renuncio?",
+            "answer": "No siempre. En muchas situaciones rutinarias, la carta puede limitarse a comunicar la renuncia y el último día laboral. Si tu relación de trabajo exige información adicional, revisa el contrato o la política aplicable."
+          },
+          {
+            "question": "¿Cuánto tiempo de aviso debo dar?",
+            "answer": "No existe un período universal que aplique a todas las personas. Revisa tu contrato, políticas laborales, convenio colectivo cuando corresponda y requisitos locales antes de elegir el último día."
+          },
+          {
+            "question": "¿Debo mencionar mi nueva empresa?",
+            "answer": "Normalmente no es necesario. Puedes indicar que aceptaste otra oportunidad cuando quieras dar contexto, pero una carta rutinaria de renuncia generalmente no necesita identificar al nuevo empleador."
+          },
+          {
+            "question": "¿Puedo escribir una carta de renuncia si me voy por un conflicto?",
+            "answer": "Sí, pero conviene mantener la renuncia basada en hechos. Cuando existen acusaciones serias, preguntas legales, discriminación, pagos pendientes, seguridad u otra disputa, considera si corresponde usar un proceso separado o buscar orientación cualificada."
+          },
+          {
+            "question": "¿Debo ofrecer entrenar a mi reemplazo?",
+            "answer": "Puedes ofrecer apoyo razonable durante el tiempo restante cuando sea apropiado. Evita prometer disponibilidad ilimitada o trabajo después de terminar la relación laboral salvo que exista un acuerdo separado."
+          },
+          {
+            "question": "¿Puedo retirar una renuncia después de enviarla?",
+            "answer": "Eso depende de la empresa, la relación laboral y las reglas aplicables. No asumas que una renuncia puede retirarse automáticamente. Si tu decisión cambia, comunícalo rápidamente y busca orientación adecuada cuando sea necesario."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "linkedin-bio",
+    "paths": {
+      "en": "/en/guides/how-to-write-a-linkedin-about-section",
+      "es": "/es/guias/como-escribir-seccion-acerca-de-linkedin"
+    },
+    "translations": {
+      "en": {
+        "title": "How to Write a LinkedIn About Section That Sounds Professional and Specific",
+        "seoTitle": "How to Write a LinkedIn About Section: Structure, Examples and Checklist | ApplyKit",
+        "seoDescription": "Learn how to write a LinkedIn About section that explains your role, experience, strengths, and direction without sounding generic or copying your resume.",
+        "eyebrow": "LinkedIn About guide",
+        "summary": "A strong LinkedIn About section gives profile visitors a fast, credible picture of what you do, what you are good at, and the kind of work you want to be associated with. It should complement the rest of your profile rather than repeat every job entry. This guide shows how to build a concise professional summary, choose useful keywords, avoid vague claims, and edit a generated draft into something that sounds like you.",
+        "sections": [
+          {
+            "heading": "Understand the job of the About section",
+            "paragraphs": [
+              "The About section sits between a headline and a full resume. It gives recruiters, hiring managers, clients, and professional contacts more context than a job title can provide, but it should remain easier to scan than a chronological work history. Its purpose is to explain your professional identity in plain language.",
+              "A useful About section helps a reader answer four questions quickly: what kind of professional are you, what work do you actually do, which strengths or tools are central to that work, and what direction are you pursuing. When those answers are clear, the rest of the profile becomes easier to interpret."
+            ]
+          },
+          {
+            "heading": "Start with a clear professional identity",
+            "paragraphs": [
+              "The first lines matter because they are the part most likely to be seen before a reader expands the section. Open with your current role, professional area, or a precise description of the work you do. Avoid starting with a motivational quote, a long personal story, or a list of adjectives that could describe almost anyone.",
+              "For example, 'Systems analyst focused on application quality, reporting, and production support' gives more usable information than 'passionate technology professional committed to excellence.' The first version helps the reader categorize your experience immediately."
+            ],
+            "bullets": [
+              "Name your role or professional area early.",
+              "Use language that matches the work you actually perform.",
+              "Keep the opening understandable to someone outside your current company.",
+              "Avoid inflated labels that are not supported by your experience."
+            ]
+          },
+          {
+            "heading": "Choose evidence instead of adjectives",
+            "paragraphs": [
+              "Words such as hardworking, results-driven, dynamic, proactive, and innovative are common because they sound positive, but they provide little evidence by themselves. Replace them with responsibilities, tools, problems, or outcomes that show how you work.",
+              "A QA professional can mention functional testing, API validation, SQL investigation, regression testing, production issue analysis, or documentation. A business intelligence professional can mention Power BI, data modeling, Power Query, dashboard development, and stakeholder reporting. Specific nouns and activities make the profile more credible than a stack of personality claims."
+            ]
+          },
+          {
+            "heading": "Use keywords naturally",
+            "paragraphs": [
+              "LinkedIn profiles are often discovered through role names, tools, specialties, industries, and skills. It makes sense to include terms that accurately describe your background, but keyword use should still read like normal professional writing. A paragraph that looks like a search-term list is difficult for people to read and can weaken trust.",
+              "Use the terminology that employers in your target area use when it is accurate for you. If your work includes Power BI, SQL Server, Postman, Dynamics 365, or data modeling, those terms can appear where you describe real responsibilities. Do not add technologies simply because they are popular."
+            ],
+            "bullets": [
+              "Prioritize role names and skills that match your real experience.",
+              "Use important terms in complete sentences.",
+              "Avoid repeating the same keyword several times without adding context.",
+              "Remove technologies you have only seen but cannot discuss confidently."
+            ]
+          },
+          {
+            "heading": "Decide whether to write in first person",
+            "paragraphs": [
+              "First person usually works well for a LinkedIn About section because the profile represents you directly. Phrases such as 'I work with,' 'I focus on,' and 'My experience includes' can sound natural and make the section easier to read.",
+              "Third person is not automatically wrong, but it can feel more formal or detached on a personal LinkedIn profile. Choose one voice and keep it consistent. Switching between 'I' and your own name makes the section feel assembled from different sources."
+            ]
+          },
+          {
+            "heading": "Add direction without sounding desperate",
+            "paragraphs": [
+              "You can indicate the kind of work you want to continue doing without writing a public plea for employment. A concise closing can mention the areas you are interested in developing, the type of problems you enjoy solving, or the roles where your background is most relevant.",
+              "When you are actively job searching, keep the language professional and forward-looking. 'Interested in QA and application analyst opportunities where testing, APIs, SQL, and production support are central to the role' is clearer than 'I urgently need a new opportunity.'"
+            ]
+          },
+          {
+            "heading": "Keep the profile aligned with the rest of LinkedIn",
+            "paragraphs": [
+              "Your About section should agree with your headline, experience entries, skills, and visible career history. If the summary claims senior leadership responsibility while the experience section does not support it, the inconsistency can create doubts. The same is true for tools, certifications, industries, and years of experience.",
+              "Use the About section to connect the pieces of the profile, not to invent a stronger version of them. It can explain a career transition, combine technical and business responsibilities, or highlight recurring themes that are spread across several jobs."
+            ],
+            "bullets": [
+              "Check role titles and dates for consistency.",
+              "Use the same professional direction across headline and About section.",
+              "Make sure important skills are supported somewhere in your experience.",
+              "Remove claims that would be difficult to explain in an interview."
+            ]
+          },
+          {
+            "heading": "Common LinkedIn About mistakes",
+            "paragraphs": [
+              "The most common weakness is generic language. A summary can be grammatically correct and still say almost nothing about the person behind the profile. Another frequent problem is copying a resume objective or pasting a long list of responsibilities without turning them into a coherent professional story."
+            ],
+            "bullets": [
+              "Opening with a quote instead of professional context.",
+              "Using several vague adjectives without evidence.",
+              "Copying an entire resume summary word for word.",
+              "Listing every tool you have ever used without showing relevance.",
+              "Writing one dense block that is difficult to scan on mobile.",
+              "Claiming expertise or seniority that the experience section does not support."
+            ]
+          },
+          {
+            "heading": "Final LinkedIn About checklist",
+            "paragraphs": [
+              "Read the final draft as someone who does not know you. The reader should understand your professional area, strongest relevant capabilities, and direction without needing internal company context or guessing what your job title means."
+            ],
+            "bullets": [
+              "The opening identifies your professional role or area clearly.",
+              "The section includes concrete skills, responsibilities, or types of work.",
+              "Keywords appear naturally and accurately.",
+              "The voice is consistent from beginning to end.",
+              "The summary agrees with the rest of the profile.",
+              "The closing gives useful direction without sounding urgent or generic.",
+              "Every claim is something you can support in a conversation or interview."
+            ]
+          }
+        ],
+        "example": {
+          "heading": "Example: LinkedIn About section for a systems and QA professional",
+          "context": "Profile: Systems Analyst working with application QA, Dynamics 365, Power BI, SQL, Postman, production support, and process automation. Target direction: QA Analyst, Application Analyst, or BI-oriented systems roles.",
+          "text": "I am a Systems Analyst focused on application quality, business systems, reporting, and production support. My experience includes functional and regression testing, API validation with Postman, SQL-based investigation, Dynamics 365 and Dataverse support, Power BI reporting, and process automation.\n\nIn my current work, I help validate changes before production, investigate incidents by combining system logs and data queries, document findings, and collaborate with business areas to confirm that applications and reports behave as expected. I also work with reporting and automation solutions that improve visibility and reduce manual steps.\n\nI am particularly interested in roles where quality assurance, application analysis, data validation, APIs, and business reporting intersect. I value clear documentation, practical problem solving, and reliable solutions that users can trust.",
+          "whyItWorks": [
+            "The opening states a clear professional area instead of using a slogan.",
+            "Specific tools and responsibilities support the claims.",
+            "The second paragraph explains how the work is performed rather than listing only keywords.",
+            "The closing identifies a realistic professional direction without asking directly for a job."
+          ]
+        },
+        "faq": [
+          {
+            "question": "How long should a LinkedIn About section be?",
+            "answer": "There is no single ideal length. It should be long enough to explain your professional focus and evidence without becoming a duplicate resume. A few short paragraphs are often easier to scan than one large block."
+          },
+          {
+            "question": "Should I write my LinkedIn About section in first person?",
+            "answer": "First person is usually a natural choice for a personal LinkedIn profile. Third person can work in some contexts, but whichever voice you choose should remain consistent."
+          },
+          {
+            "question": "Should I include keywords in my LinkedIn profile?",
+            "answer": "Yes, when they accurately describe your role, skills, tools, or target area. Use them in normal sentences rather than turning the summary into a list of search terms."
+          },
+          {
+            "question": "Can I say that I am looking for work?",
+            "answer": "You can state the types of opportunities or professional areas you are interested in. Keep the wording specific and professional rather than making the entire summary an urgent job request."
+          },
+          {
+            "question": "Should my LinkedIn About section repeat my resume summary?",
+            "answer": "It can share the same core positioning, but copying it word for word wastes an opportunity to add context. LinkedIn gives you more room to explain how your skills connect and what direction you are pursuing."
+          },
+          {
+            "question": "Can I use a generated LinkedIn bio without editing it?",
+            "answer": "Treat a generated version as a draft. Confirm every skill and responsibility, adjust the voice to sound like you, and make sure the result matches the rest of your profile before publishing it."
+          }
+        ]
+      },
+      "es": {
+        "title": "Cómo escribir la sección Acerca de de LinkedIn de forma profesional y específica",
+        "seoTitle": "Cómo escribir el Acerca de de LinkedIn: estructura, ejemplos y checklist | ApplyKit",
+        "seoDescription": "Aprende a escribir una sección Acerca de de LinkedIn que explique tu rol, experiencia, fortalezas y dirección profesional sin sonar genérica ni copiar tu CV.",
+        "eyebrow": "Guía de LinkedIn",
+        "summary": "Una buena sección Acerca de de LinkedIn permite que reclutadores, encargados de contratación, clientes y contactos profesionales entiendan rápidamente qué haces, en qué eres competente y con qué tipo de trabajo quieres relacionarte. Debe complementar el resto del perfil en lugar de repetir cada experiencia laboral. Esta guía explica cómo crear un resumen profesional claro, elegir palabras clave útiles, evitar afirmaciones vagas y convertir un borrador generado en un texto que realmente suene a ti.",
+        "sections": [
+          {
+            "heading": "Entiende para qué sirve la sección Acerca de",
+            "paragraphs": [
+              "La sección Acerca de se encuentra entre un titular breve y un CV completo. Ofrece más contexto del que puede dar un cargo, pero debe seguir siendo más fácil de leer que un historial laboral cronológico. Su objetivo es explicar tu identidad profesional con lenguaje claro.",
+              "Una sección útil permite responder rápido cuatro preguntas: qué tipo de profesional eres, qué trabajo realizas realmente, cuáles habilidades o herramientas son centrales en ese trabajo y hacia qué dirección profesional te estás moviendo. Cuando esas respuestas son claras, el resto del perfil se entiende mejor."
+            ]
+          },
+          {
+            "heading": "Comienza con una identidad profesional clara",
+            "paragraphs": [
+              "Las primeras líneas importan porque suelen ser lo primero que se ve antes de expandir la sección. Empieza con tu rol actual, área profesional o una descripción precisa del trabajo que realizas. Evita abrir con una frase motivacional, una historia personal extensa o una lista de adjetivos que podría describir a casi cualquier persona.",
+              "Por ejemplo, 'Analista de Sistemas enfocado en calidad de aplicaciones, reportería y soporte a producción' ofrece más información que 'profesional tecnológico apasionado y comprometido con la excelencia'. La primera versión ayuda a clasificar tu experiencia de inmediato."
+            ],
+            "bullets": [
+              "Menciona tu rol o área profesional desde el inicio.",
+              "Usa lenguaje que describa el trabajo que realmente realizas.",
+              "Procura que alguien fuera de tu empresa pueda entenderlo.",
+              "Evita títulos exagerados que tu experiencia no respalde."
+            ]
+          },
+          {
+            "heading": "Usa evidencia en lugar de adjetivos",
+            "paragraphs": [
+              "Palabras como proactivo, dinámico, innovador, orientado a resultados o trabajador suenan positivas, pero por sí solas dicen poco. Sustitúyelas por responsabilidades, herramientas, problemas o resultados que permitan entender cómo trabajas.",
+              "Un profesional de QA puede mencionar pruebas funcionales, validación de APIs, consultas SQL, regresión, análisis de incidencias en producción o documentación. Un profesional de inteligencia de negocios puede mencionar Power BI, modelado de datos, Power Query, dashboards y reportería para áreas de negocio. Los sustantivos y actividades concretas generan más credibilidad que una acumulación de cualidades."
+            ]
+          },
+          {
+            "heading": "Usa palabras clave de forma natural",
+            "paragraphs": [
+              "Los perfiles de LinkedIn suelen encontrarse mediante nombres de puestos, herramientas, especialidades, industrias y habilidades. Tiene sentido incluir términos que describen correctamente tu experiencia, pero el texto debe seguir pareciendo una presentación profesional normal. Un párrafo que parece una lista de búsquedas es difícil de leer y puede reducir la confianza.",
+              "Utiliza la terminología que emplean las empresas de tu área cuando realmente aplica a tu experiencia. Si trabajas con Power BI, SQL Server, Postman, Dynamics 365 o modelado de datos, esos términos pueden aparecer al describir responsabilidades verdaderas. No agregues tecnologías únicamente porque estén de moda."
+            ],
+            "bullets": [
+              "Prioriza cargos y habilidades que coincidan con tu experiencia real.",
+              "Incluye los términos importantes dentro de oraciones completas.",
+              "Evita repetir la misma palabra clave varias veces sin agregar contexto.",
+              "Elimina tecnologías que solo conoces superficialmente y no podrías explicar con seguridad."
+            ]
+          },
+          {
+            "heading": "Decide si escribirás en primera persona",
+            "paragraphs": [
+              "La primera persona suele funcionar bien en LinkedIn porque el perfil te representa directamente. Frases como 'Trabajo con', 'Me enfoco en' o 'Mi experiencia incluye' pueden sonar naturales y hacer que el texto resulte más cercano.",
+              "La tercera persona tampoco es incorrecta, pero puede sentirse más formal o distante en un perfil personal. Elige una voz y mantenla. Cambiar entre 'yo' y tu propio nombre hace que la sección parezca formada por textos de fuentes distintas."
+            ]
+          },
+          {
+            "heading": "Añade dirección profesional sin sonar desesperado",
+            "paragraphs": [
+              "Puedes indicar el tipo de trabajo que te interesa seguir desarrollando sin convertir la sección en una solicitud pública urgente de empleo. Un cierre breve puede mencionar áreas que deseas profundizar, problemas que disfrutas resolver o puestos donde tu experiencia resulta más relevante.",
+              "Cuando estás buscando empleo activamente, mantén un lenguaje profesional y orientado al futuro. 'Interesado en oportunidades de QA y análisis de aplicaciones donde las pruebas, APIs, SQL y soporte a producción sean parte central del rol' es más claro que 'Necesito urgentemente una nueva oportunidad'."
+            ]
+          },
+          {
+            "heading": "Mantén coherencia con el resto del perfil",
+            "paragraphs": [
+              "La sección Acerca de debe coincidir con tu titular, experiencias, habilidades e historial profesional visible. Si el resumen afirma que has liderado equipos de alto nivel y la experiencia no muestra algo que lo respalde, esa inconsistencia puede generar dudas. Lo mismo aplica a herramientas, certificaciones, industrias y años de experiencia.",
+              "Usa esta sección para conectar las piezas del perfil, no para inventar una versión más fuerte de ellas. Puede explicar una transición profesional, unir responsabilidades técnicas y de negocio o resaltar temas recurrentes que aparecen distribuidos entre varios empleos."
+            ],
+            "bullets": [
+              "Comprueba que cargos y fechas sean coherentes.",
+              "Mantén una dirección profesional similar entre titular y Acerca de.",
+              "Procura que las habilidades importantes tengan respaldo en alguna experiencia.",
+              "Elimina afirmaciones difíciles de explicar en una entrevista."
+            ]
+          },
+          {
+            "heading": "Errores frecuentes en la sección Acerca de",
+            "paragraphs": [
+              "La debilidad más común es el lenguaje genérico. Un resumen puede estar perfectamente escrito y aun así decir muy poco sobre la persona detrás del perfil. Otro problema frecuente es copiar un objetivo del CV o pegar una lista extensa de responsabilidades sin convertirla en una historia profesional coherente."
+            ],
+            "bullets": [
+              "Abrir con una cita en lugar de contexto profesional.",
+              "Usar varios adjetivos vagos sin evidencia.",
+              "Copiar palabra por palabra el resumen del CV.",
+              "Enumerar todas las herramientas usadas alguna vez sin explicar su relevancia.",
+              "Escribir un solo bloque denso difícil de leer desde el móvil.",
+              "Afirmar experiencia o seniority que el historial laboral no respalda."
+            ]
+          },
+          {
+            "heading": "Checklist final para tu Acerca de de LinkedIn",
+            "paragraphs": [
+              "Lee la versión final como si fueras una persona que no te conoce. Debe quedar claro tu campo profesional, tus capacidades más relevantes y tu dirección sin depender de contexto interno de tu empresa ni de cargos difíciles de interpretar."
+            ],
+            "bullets": [
+              "La apertura identifica claramente tu rol o área profesional.",
+              "Incluye habilidades, responsabilidades o tipos de trabajo concretos.",
+              "Las palabras clave aparecen de manera natural y correcta.",
+              "La voz se mantiene consistente de principio a fin.",
+              "El resumen coincide con el resto del perfil.",
+              "El cierre aporta dirección sin sonar urgente ni genérico.",
+              "Cada afirmación puede respaldarse en una conversación o entrevista."
+            ]
+          }
+        ],
+        "example": {
+          "heading": "Ejemplo: Acerca de de LinkedIn para un profesional de sistemas y QA",
+          "context": "Perfil: Analista de Sistemas con trabajo en QA de aplicaciones, Dynamics 365, Power BI, SQL, Postman, soporte a producción y automatización de procesos. Dirección objetivo: QA Analyst, Application Analyst o roles de sistemas con enfoque en BI.",
+          "text": "Soy Analista de Sistemas con enfoque en calidad de aplicaciones, sistemas empresariales, reportería y soporte a producción. Mi experiencia incluye pruebas funcionales y de regresión, validación de APIs con Postman, investigación mediante SQL, soporte de Dynamics 365 y Dataverse, reportería en Power BI y automatización de procesos.\n\nEn mi trabajo actual participo en la validación de cambios antes de producción, investigación de incidencias combinando logs y consultas de datos, documentación de hallazgos y coordinación con áreas de negocio para confirmar que aplicaciones y reportes funcionen como se espera. También trabajo con soluciones de reportería y automatización que mejoran la visibilidad y reducen pasos manuales.\n\nMe interesan especialmente los roles donde convergen aseguramiento de calidad, análisis de aplicaciones, validación de datos, APIs y reportería de negocio. Valoro la documentación clara, la resolución práctica de problemas y las soluciones confiables para los usuarios.",
+          "whyItWorks": [
+            "La apertura define un área profesional clara sin recurrir a un eslogan.",
+            "Las herramientas y responsabilidades concretas respaldan las afirmaciones.",
+            "El segundo párrafo explica cómo se realiza el trabajo en vez de limitarse a palabras clave.",
+            "El cierre muestra una dirección profesional realista sin pedir directamente un empleo."
+          ]
+        },
+        "faq": [
+          {
+            "question": "¿Qué tan larga debe ser la sección Acerca de de LinkedIn?",
+            "answer": "No existe una longitud única ideal. Debe ser suficiente para explicar tu enfoque y evidencia sin convertirse en una copia del CV. Varios párrafos cortos suelen ser más fáciles de leer que un bloque grande."
+          },
+          {
+            "question": "¿Debo escribir el Acerca de de LinkedIn en primera persona?",
+            "answer": "La primera persona suele ser natural en un perfil personal. La tercera persona también puede funcionar en algunos contextos, pero la voz elegida debe mantenerse consistente."
+          },
+          {
+            "question": "¿Debo usar palabras clave en mi perfil de LinkedIn?",
+            "answer": "Sí, cuando describan correctamente tu rol, habilidades, herramientas o área objetivo. Úsalas dentro de oraciones normales en lugar de convertir el resumen en una lista de términos de búsqueda."
+          },
+          {
+            "question": "¿Puedo decir que estoy buscando empleo?",
+            "answer": "Puedes indicar los tipos de oportunidades o áreas profesionales que te interesan. Mantén el texto específico y profesional en lugar de convertir todo el resumen en una solicitud urgente."
+          },
+          {
+            "question": "¿El Acerca de debe repetir el resumen de mi CV?",
+            "answer": "Puede compartir el mismo posicionamiento principal, pero copiarlo palabra por palabra desperdicia la oportunidad de añadir contexto. LinkedIn permite explicar mejor cómo se conectan tus habilidades y hacia dónde quieres avanzar."
+          },
+          {
+            "question": "¿Puedo publicar una bio generada sin editarla?",
+            "answer": "Trata el resultado generado como un borrador. Confirma cada habilidad y responsabilidad, ajusta la voz para que suene a ti y verifica que coincida con el resto del perfil antes de publicarlo."
+          }
+        ]
+      }
+    }
+  }
+]

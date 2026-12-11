@@ -11,3 +11,25 @@ const extraInvalid=[['salary-band-position',{b:80,c:80}],['salary-range-spread',
 for(const [id,patch] of extraInvalid)test(`${id}: invalid expansion relation`,()=>assert.throws(()=>calculate(id,{...example(catalog.find(t=>t.id===id)),...patch})));
 const extraEdge=[['salary-band-position',{a:100},150],['salary-band-overlap',{c:70,d:90},0],['tiered-sales-commission',{a:5000},250],['tiered-sales-commission',{a:10000},500],['commission-draw-reconciliation',{a:1000},-800],['option-exercise-spread',{b:5},0],['overtime-premium-only',{c:1},0],['leave-cap-time',{b:120},0],['leave-carryover-loss',{a:40},0],['exit-discretionary-spend',{a:3000},0],['employee-turnover-rate',{c:0},0],['employee-retention-rate',{b:100},100],['vacancy-rate',{b:0},0],['headcount-growth',{b:40},-50],['candidate-withdrawal-rate',{b:0},0],['offers-required-for-hires',{a:10,b:60},17],['retainer-overage-charge',{b:12},0],['project-budget-variance',{b:1600},-400],['invoice-late-charge',{c:0},0],['currency-payment-scenario',{c:0},1200],['flex-time-balance',{b:35},-7],['work-in-progress-estimate',{a:0},0],['automation-time-savings',{b:18},-5],['capacity-buffer-hours',{b:180},-20],['relocation-rent-difference',{b:800},-1200],['guaranteed-compensation-share',{b:0},100],['offer-bonus-break-even',{b:80000},0],['benefit-stipend-coverage',{b:300},100],['retirement-lump-growth',{b:-10,c:2},8100],['retirement-annual-contributions',{b:0},3000],['retirement-annual-contributions',{b:5,c:0},0],['retirement-monthly-contribution-target',{a:210,b:2,c:10},100],['retirement-fixed-annuity-scenario',{a:210,b:2,c:10},121],['retirement-fee-impact',{c:0},0],['retirement-savings-progress',{a:180000},120],['two-bracket-tax-scenario',{a:20000},2000],['two-bracket-tax-scenario',{a:30000},3000],['three-bracket-tax-scenario',{a:35000},3250],['tax-credit-offset',{b:500},2500],['contribution-cap-paycheck',{b:60000},0],['contribution-cap-paycheck',{b:0},125],['payroll-contribution-rate-change',{c:3},-400],['learning-credit-renewal-gap',{b:45},0],['salary-payment-delay-cash-gap',{b:1500},0],['budget-after-promotion',{b:2700},-280]];
 for(const [id,patch,expected] of extraEdge)test(`${id}: expansion boundary`,()=>{const actual=calculate(id,{...example(catalog.find(t=>t.id===id)),...patch});assert.ok(Math.abs(actual-expected)<=Math.max(1e-8,Math.abs(expected)*1e-10),`${actual} != ${expected}`)});
+
+import {scenarios} from './scenarios.mjs';
+import {guides,topics,toolNotes,guideForTool,qualityPairs} from './editorial/quality.mjs';
+import {canShowAds,adMarkup,reviewedCalculatorIds} from './editorial/ad-policy.mjs';
+test('editorial catalog: 40 distinct bilingual guides and all 292 calculator-specific notes',()=>{
+ assert.equal(guides.length,40);assert.equal(new Set(guides.map(g=>g.id)).size,40);assert.equal(Object.keys(toolNotes).length,292);assert.equal(new Set(qualityPairs.flat()).size,92);
+ const assigned=topics.flatMap(g=>g.toolIds);assert.equal(assigned.length,292);assert.equal(new Set(assigned).size,292);
+ for(const t of catalog){assert.ok(guideForTool(t.id));assert.ok(toolNotes[t.id].en.length>35&&toolNotes[t.id].es.length>35);assert.notEqual(toolNotes[t.id].en,toolNotes[t.id].es);}
+ for(const l of ['en','es'])assert.equal(new Set(Object.values(toolNotes).map(x=>x[l])).size,292);
+});
+for(const t of catalog)test(`${t.id}: two valid independent sensitivity cases`,()=>{
+ const raw=example(t),base=calculate(t.id,raw),rows=scenarios(t,raw);assert.equal(rows.length,2);
+ assert.equal(new Set(rows.map(r=>r.key+':'+r.value)).size,2);
+ for(const r of rows){assert.equal(r.original,raw[r.key]);assert.notEqual(r.original,r.value);assert.equal(calculate(t.id,{...raw,[r.key]:r.value}),r.result);assert.equal(r.result-base,r.delta);assert.notEqual(r.result,base);}
+ assert.deepEqual(raw,example(t));
+});
+test('advertising stays disabled by default, legacy flags cannot bypass review and consent',()=>{
+ const id=catalog[0].id,env={NEXT_PUBLIC_ADSENSE_ENABLED:'true',NEXT_PUBLIC_ADSENSE_SITE_APPROVED:'true',NEXT_PUBLIC_ADSENSE_CONSENT_READY:'true',NEXT_PUBLIC_ADSENSE_CLIENT:'ca-pub-2860965210851539',NEXT_PUBLIC_ADSENSE_CONTENT_FAQ_SLOT:'2100096449'};
+ assert.equal(reviewedCalculatorIds.length,0);assert.equal(canShowAds(id,env),false);assert.equal(canShowAds(id,env,[id]),true);
+ for(const k of Object.keys(env))assert.equal(canShowAds(id,{...env,[k]:''},[id]),false,k);
+ assert.equal(canShowAds(id,{NEXT_PUBLIC_ENABLE_ADS:'true'},[id]),false);assert.equal(adMarkup(catalog[0],'en',env),'');assert.equal(adMarkup(catalog[0],'es',env),'');
+});

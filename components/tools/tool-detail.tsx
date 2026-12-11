@@ -11,6 +11,9 @@ import { getToolPath } from "@/lib/tools/tools-data";
 import { absoluteUrl, siteName } from "@/lib/seo/metadata";
 import { getPublicTools } from "@/lib/tools/public-tools";
 import { AdSlot } from "@/components/ads/ad-slot";
+import { AdsenseScript } from "@/components/ads/adsense-script";
+import { canMonetizeGenerator } from "@/lib/site/adsense";
+import { getToolEditorialContent } from "@/lib/content-tool-editorial";
 
 function getDefaultFaq(locale: Locale): ToolFaqItem[] {
   return locale === "es"
@@ -85,6 +88,18 @@ export async function ToolDetail({ tool, locale }: Readonly<{ tool: ToolDefiniti
     .slice(0, 3);
   const fallbackRelatedTools = allToolsResult.tools.filter((item) => item.slug !== tool.slug).slice(0, 3);
   const visibleRelatedTools = relatedTools.length > 0 ? relatedTools : fallbackRelatedTools;
+  const editorial = getToolEditorialContent(tool.slug, locale);
+  const guidePaths: Record<string, [string, string]> = {
+    "cover-letter-generator": ["how-to-write-a-cover-letter", "como-escribir-carta-presentacion"],
+    "job-application-email-generator": ["how-to-email-your-resume", "como-enviar-cv-por-correo"],
+    "follow-up-email-generator": ["how-to-follow-up-after-an-interview", "como-dar-seguimiento-despues-entrevista"],
+    "recruiter-message-generator": ["how-to-message-a-recruiter-on-linkedin", "como-escribir-a-un-reclutador-en-linkedin"],
+    "salary-negotiation-email-generator": ["how-to-negotiate-salary-by-email", "como-negociar-salario-por-correo"],
+    "resignation-letter-generator": ["how-to-write-a-resignation-letter", "como-escribir-carta-renuncia"],
+    "linkedin-bio-generator": ["how-to-write-a-linkedin-about-section", "como-escribir-seccion-acerca-de-linkedin"],
+    "professional-bio-generator": ["how-to-write-a-professional-bio", "como-escribir-biografia-profesional"]
+  };
+  const guide = guidePaths[tool.slug];
   const faq = copy.faq && copy.faq.length > 0 ? copy.faq : getDefaultFaq(locale);
 
   return (
@@ -120,7 +135,24 @@ export async function ToolDetail({ tool, locale }: Readonly<{ tool: ToolDefiniti
 
       <div className="mt-8"><ToolGenerator tool={tool} locale={locale} /></div>
 
-      <AdSlot locale={locale} placement="tool_before_faq" className="mt-10" />
+      {editorial ? (
+        <section className="brand-panel mt-8 rounded-3xl p-5 sm:p-8 text-slate-700 leading-7">
+          <h2 className="text-2xl font-semibold text-slate-950">{editorial.heading}</h2>
+          <p className="mt-3">{editorial.intro}</p>
+          {editorial.sections.map(section => (
+            <div key={section.heading} className="mt-6">
+              <h3 className="text-lg font-semibold text-slate-950">{section.heading}</h3>
+              {section.body.map(paragraph => <p key={paragraph} className="mt-2">{paragraph}</p>)}
+              {section.bullets?.length ? <ul className="mt-2 list-disc pl-5">{section.bullets.map(bullet => <li key={bullet}>{bullet}</li>)}</ul> : null}
+            </div>
+          ))}
+          <h3 className="mt-6 text-lg font-semibold text-slate-950">{editorial.example.heading}</h3>
+          <p className="mt-2">{editorial.example.context}</p>
+          <p className="mt-2 whitespace-pre-wrap break-words rounded-xl bg-slate-50 p-4">{editorial.example.text}</p>
+          {guide ? <a className="mt-5 inline-block font-semibold text-blue-700 underline" href={locale === "es" ? `/es/guias/${guide[1]}/` : `/en/guides/${guide[0]}/`}>{locale === "es" ? "Consultar la guía completa" : "Read the full guide"}</a> : null}
+        </section>
+      ) : null}
+      {canMonetizeGenerator(tool.slug) ? <><AdsenseScript /><AdSlot locale={locale} placement="tool_before_faq" className="mt-10" /></> : null}
 
       <FaqSection locale={locale} faq={faq} />
       <RelatedTools locale={locale} tools={visibleRelatedTools} />

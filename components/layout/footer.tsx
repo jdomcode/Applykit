@@ -28,6 +28,8 @@ export function Footer({ locale }: Readonly<{ locale: Locale }>) {
             {dictionary.nav.tools}
           </Link>
           <a href={locale === "es" ? "/es/calculadoras/" : "/en/calculators/"} className="hover:text-slate-950">{locale === "es" ? "Calculadoras" : "Calculators"}</a>
+          <a href={locale === "es" ? "/es/guias/" : "/en/guides/"} className="hover:text-slate-950">{locale === "es" ? "Guías" : "Guides"}</a>
+          <a href={locale === "es" ? "/es/metodologia-de-calculo/" : "/en/calculation-methodology/"} className="hover:text-slate-950">{locale === "es" ? "Metodología" : "Methodology"}</a>
           <Link href={getAboutPath(locale)} className="hover:text-slate-950">
             {dictionary.footer.about}
           </Link>
@@ -47,6 +49,10 @@ export function Footer({ locale }: Readonly<{ locale: Locale }>) {
 
         <nav className="grid content-start gap-3" aria-label={locale === "es" ? "Legal" : "Legal"}>
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">Legal</p>
+          <a href={locale === "es" ? "/es/criterios-editoriales/" : "/en/editorial-guidelines/"} className="hover:text-slate-950">{locale === "es" ? "Criterios editoriales" : "Editorial standards"}</a>
+          <a href={locale === "es" ? "/es/fuentes/" : "/en/sources/"} className="hover:text-slate-950">{locale === "es" ? "Fuentes" : "Sources"}</a>
+          <a href={locale === "es" ? "/es/correcciones/" : "/en/corrections/"} className="hover:text-slate-950">{locale === "es" ? "Correcciones" : "Corrections"}</a>
+          <a href={locale === "es" ? "/es/actualizaciones/" : "/en/updates/"} className="hover:text-slate-950">{locale === "es" ? "Actualizaciones" : "Updates"}</a>
           <Link href={getPrivacyPath(locale)} className="hover:text-slate-950">
             {dictionary.footer.privacy}
           </Link>

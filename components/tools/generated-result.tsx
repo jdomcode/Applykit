@@ -3,7 +3,6 @@
 import { useState } from "react";
 import type { Locale } from "@/lib/i18n/config";
 import { Button } from "@/components/ui/button";
-import { AdSlot } from "@/components/ads/ad-slot";
 
 type GeneratedResultProps = Readonly<{
   title: string;
@@ -69,7 +68,6 @@ export function GeneratedResult({
           : "You can edit the result before copying it. The text is generated locally in your browser and ApplyKit does not save it."}
       </p>
 
-      <AdSlot locale={locale} placement="tool_result_below" variant="inline" className="mt-6" />
     </section>
   );
 }

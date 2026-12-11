@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { getSiteUrl, siteName } from "@/lib/seo/metadata";
-import { AdsenseScript } from "@/components/ads/adsense-script";
 import "./globals.css";
 
 function getLangBootstrapScript() {
@@ -36,7 +35,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           Skip to content
         </a>
         <script dangerouslySetInnerHTML={{ __html: getLangBootstrapScript() }} />
-        <AdsenseScript />
         {children}
       </body>
     </html>

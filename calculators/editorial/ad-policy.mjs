@@ -1,0 +1,6 @@
+// Default deny. Explicitly approve specific pages only after human editorial
+// review, site approval in AdSense and the regional CMP checks. No network call
+// is made in review builds. This file is not copied to the public assets.
+export const reviewedCalculatorIds=Object.freeze([]);
+export function canShowAds(id,env=process.env,reviewed=reviewedCalculatorIds){return env.NEXT_PUBLIC_ADSENSE_ENABLED==='true'&&env.NEXT_PUBLIC_ADSENSE_SITE_APPROVED==='true'&&env.NEXT_PUBLIC_ADSENSE_CONSENT_READY==='true'&&/^ca-pub-\d{16}$/.test(env.NEXT_PUBLIC_ADSENSE_CLIENT||'')&&/^\d+$/.test(env.NEXT_PUBLIC_ADSENSE_CONTENT_FAQ_SLOT||'')&&reviewed.includes(id);}
+export function adMarkup(t,l,env=process.env){if(!canShowAds(t.id,env))return '';const client=env.NEXT_PUBLIC_ADSENSE_CLIENT,slot=env.NEXT_PUBLIC_ADSENSE_CONTENT_FAQ_SLOT;return `<aside class="panel ad-placement" aria-label="${l==='es'?'Publicidad':'Advertisement'}"><p class="subtle">${l==='es'?'Publicidad':'Advertisement'}</p><ins class="adsbygoogle" style="display:block" data-ad-client="${client}" data-ad-slot="${slot}" data-ad-format="auto" data-full-width-responsive="true"></ins></aside><script async crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${client}"></script><script>(window.adsbygoogle=window.adsbygoogle||[]).push({});</script>`;}
