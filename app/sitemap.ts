@@ -12,10 +12,9 @@ type PairedPage = {
   changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"];
 };
 
-function sitemapEntry(path: string, pairedPage: PairedPage, now: Date): MetadataRoute.Sitemap[number] {
+function sitemapEntry(path: string, pairedPage: PairedPage): MetadataRoute.Sitemap[number] {
   return {
     url: absoluteUrl(path),
-    lastModified: now,
     changeFrequency: pairedPage.changeFrequency,
     priority: pairedPage.priority,
     alternates: {
@@ -29,7 +28,6 @@ function sitemapEntry(path: string, pairedPage: PairedPage, now: Date): Metadata
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
   const tools = getAllTools();
   const pairedPages: PairedPage[] = [
     { en: getHomePath("en"), es: getHomePath("es"), priority: 1, changeFrequency: "monthly" },
@@ -47,7 +45,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   return pairedPages.flatMap((pairedPage) => [
-    sitemapEntry(pairedPage.en, pairedPage, now),
-    sitemapEntry(pairedPage.es, pairedPage, now)
+    sitemapEntry(pairedPage.en, pairedPage),
+    sitemapEntry(pairedPage.es, pairedPage)
   ]);
 }

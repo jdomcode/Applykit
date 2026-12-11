@@ -22,6 +22,7 @@ export function LegalPage({ content, locale }: Readonly<{ content: LegalPageCont
                     {paragraph}
                   </p>
                 ))}
+                {section.link ? <p><a className="font-semibold underline underline-offset-4 text-[color:var(--foreground)]" href={section.link.href}>{section.link.label}</a></p> : null}
               </section>
             ))}
           </div>

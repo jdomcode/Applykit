@@ -6,6 +6,7 @@ export type LegalPageKind = "privacy" | "terms";
 export type LegalSection = {
   heading: string;
   body: string[];
+  link?: { href: string; label: string };
 };
 
 export type LegalPageContent = {
@@ -20,7 +21,7 @@ export const legalContent: Record<LegalPageKind, Record<Locale, LegalPageContent
     en: {
       title: "Privacy Policy",
       description: "How ApplyKit handles local document generation, cookies, advertising partners, and privacy choices.",
-      lastUpdated: "July 2026",
+      lastUpdated: "December 2026",
       sections: [
         {
           heading: "No account required",
@@ -46,8 +47,9 @@ export const legalContent: Record<LegalPageKind, Record<Locale, LegalPageContent
         },
         {
           heading: "Cookies and advertising",
+          link: { href: "https://adssettings.google.com/", label: "Manage ad preferences in Google" },
           body: [
-            "ApplyKit may display ads through Google AdSense or similar advertising partners on public pages. Third-party vendors, including Google, may use cookies or similar technologies to serve ads based on a user's prior visits to ApplyKit or other websites.",
+            "Advertising is off by default. If ads are enabled on eligible pages, Google and other advertising partners may use cookies or similar technologies based on prior visits to this or other websites.",
             "Google's use of advertising cookies enables Google and its partners to serve ads based on visits to ApplyKit and other sites on the Internet. Users can manage personalized advertising preferences through Google's ad settings and browser cookie controls.",
             "ApplyKit does not sell generated text, form input, account data, or private user content to advertisers."
           ]
@@ -78,7 +80,7 @@ export const legalContent: Record<LegalPageKind, Record<Locale, LegalPageContent
     es: {
       title: "Política de privacidad",
       description: "Cómo ApplyKit maneja la generación local de documentos, cookies, socios publicitarios y opciones de privacidad.",
-      lastUpdated: "Julio 2026",
+      lastUpdated: "Diciembre 2026",
       sections: [
         {
           heading: "No se requiere cuenta",
@@ -104,8 +106,9 @@ export const legalContent: Record<LegalPageKind, Record<Locale, LegalPageContent
         },
         {
           heading: "Cookies y publicidad",
+          link: { href: "https://adssettings.google.com/", label: "Gestionar mis preferencias publicitarias en Google" },
           body: [
-            "ApplyKit puede mostrar anuncios mediante Google AdSense u otros socios publicitarios similares en páginas públicas. Proveedores externos, incluido Google, pueden usar cookies o tecnologías similares para mostrar anuncios basados en visitas previas del usuario a ApplyKit o a otros sitios web.",
+            "La publicidad está desactivada por defecto. Si se activa en páginas aptas, Google y otros socios publicitarios podrán usar cookies o tecnologías similares según las visitas anteriores a este u otros sitios.",
             "El uso de cookies publicitarias por parte de Google permite que Google y sus socios muestren anuncios basados en visitas a ApplyKit y a otros sitios en Internet. Los usuarios pueden gestionar preferencias de publicidad personalizada desde la configuración de anuncios de Google y los controles de cookies del navegador.",
             "ApplyKit no vende textos generados, datos de formularios, datos de cuenta ni contenido privado de usuarios a anunciantes."
           ]

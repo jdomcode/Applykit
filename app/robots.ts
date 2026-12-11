@@ -33,8 +33,7 @@ export default function robots(): MetadataRoute.Robots {
           "/en/profile",
           "/es/profile",
           "/en/admin",
-          "/es/admin",
-          "/*.pages.dev"
+          "/es/admin"
         ]
       }
     ],

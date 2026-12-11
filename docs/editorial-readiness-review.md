@@ -1,0 +1,9 @@
+# ApplyKit: revisión editorial y de publicación
+
+- 8 generadores × 2 idiomas. Cada uno explica cuándo usarlo, incluye un ejemplo editable con datos ficticios y conserva el resultado local. El botón de ejemplo no envía ni reemplaza datos que ya se hayan escrito.
+- 292 calculadoras × 2 idiomas. Cada ficha muestra su método, advertencia propia, ejemplo reproducible, cómo cambian los resultados y guía del mismo grupo. Se puede guardar un escenario A y compararlo con entradas propias; en porcentajes la diferencia usa puntos porcentuales. Los valores no salen del navegador y se pierden al recargar.
+- 32 temas conectan todas las calculadoras y reducen enlaces arbitrarios por categoría. Las herramientas que comparten matemática pero no la decisión (por ejemplo, seguimiento a candidaturas frente a contactos y devolución de capacitación frente a un bono de firma) se enlazan como alternativas con nombres claros. Las páginas de tramos son ejemplos hipotéticos; no aplican automáticamente normas fiscales.
+- Se conserva el catálogo y las URL en lugar de crear más páginas o eliminar las ya publicadas. Se revisó la estructura completa; el repaso editorial de casos de nicho debe evaluar datos, alcance y utilidad, no solo si pasa un test de código.
+- Por diseño, el sitio no activa anuncios en la compilación de revisión, formularios ni páginas legales. No se añadió ninguna página a las listas de monetización. Antes de activar anuncios: verificar la situación real en AdSense, revisar manualmente las páginas que se quieran monetizar, confirmar los requisitos de consentimiento aplicables y probar el sitio público con y sin consentimiento. Ninguna comprobación de este repositorio equivale a aprobación de Google.
+
+Referencias: [preparar páginas para AdSense](https://support.google.com/adsense/answer/7299563?hl=es), [políticas para editores](https://support.google.com/publisherpolicies/answer/11112688?hl=es-419).

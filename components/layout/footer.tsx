@@ -2,24 +2,22 @@ import Link from "next/link";
 import { Container } from "@/components/ui/container";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { getAboutPath, getContactPath, getHomePath, getPrivacyPath, getTermsPath, getToolsPath } from "@/lib/i18n/navigation";
-import { getAllTools, getToolPath } from "@/lib/tools/tools-data";
 import type { Locale } from "@/lib/i18n/config";
 import { BrandMark } from "@/components/brand/brand-mark";
 import { siteConfig } from "@/lib/site/config";
 
 export function Footer({ locale }: Readonly<{ locale: Locale }>) {
   const dictionary = getDictionary(locale);
-  const tools = getAllTools();
 
   return (
-    <footer className="mt-16 border-t border-[color:var(--border)] bg-[linear-gradient(180deg,rgba(255,255,255,0.82)_0%,rgba(239,246,255,0.72)_100%)] backdrop-blur">
-      <Container className="grid gap-8 py-10 text-sm text-slate-600 md:grid-cols-[1.15fr_0.8fr_1fr_0.8fr] md:py-12">
+    <footer className="mt-16 border-t border-[color:var(--border)] bg-[color:var(--surface)]">
+      <Container className="grid gap-8 py-10 text-sm text-[color:var(--muted)] md:grid-cols-[1.2fr_1fr_1fr] md:py-12">
         <div>
           <Link href={getHomePath(locale)} className="inline-flex items-center gap-3 font-semibold text-slate-950">
             <BrandMark caption={locale === "es" ? "Documentos laborales claros" : "Clear job-search documents"} />
           </Link>
           <p className="mt-4 max-w-sm leading-6">{dictionary.footer.tagline}</p>
-          <p className="mt-4 text-xs font-medium text-slate-500">{siteConfig.contactEmail}</p>
+          <a href={`mailto:${siteConfig.contactEmail}`} className="mt-4 inline-block text-sm font-semibold underline underline-offset-4">{siteConfig.contactEmail}</a>
         </div>
 
         <nav className="grid content-start gap-3" aria-label={locale === "es" ? "Producto" : "Product"}>
@@ -38,17 +36,8 @@ export function Footer({ locale }: Readonly<{ locale: Locale }>) {
           </Link>
         </nav>
 
-        <nav className="grid content-start gap-3" aria-label={locale === "es" ? "Herramientas" : "Tools"}>
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">{locale === "es" ? "Herramientas" : "Tools"}</p>
-          {tools.map((tool) => (
-            <Link key={tool.slug} href={getToolPath(locale, tool.slug)} className="hover:text-slate-950">
-              {tool.translations[locale].title}
-            </Link>
-          ))}
-        </nav>
-
-        <nav className="grid content-start gap-3" aria-label={locale === "es" ? "Legal" : "Legal"}>
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">Legal</p>
+        <nav className="grid content-start gap-3" aria-label={locale === "es" ? "Confianza y aspectos legales" : "Trust and legal"}>
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">{locale === "es" ? "Confianza y aspectos legales" : "Trust and legal"}</p>
           <a href={locale === "es" ? "/es/criterios-editoriales/" : "/en/editorial-guidelines/"} className="hover:text-slate-950">{locale === "es" ? "Criterios editoriales" : "Editorial standards"}</a>
           <a href={locale === "es" ? "/es/fuentes/" : "/en/sources/"} className="hover:text-slate-950">{locale === "es" ? "Fuentes" : "Sources"}</a>
           <a href={locale === "es" ? "/es/correcciones/" : "/en/corrections/"} className="hover:text-slate-950">{locale === "es" ? "Correcciones" : "Corrections"}</a>

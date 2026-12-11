@@ -1,10 +1,11 @@
-import type { FormEvent } from "react";
+import { useRef, useState, type FormEvent } from "react";
 import type { Locale } from "@/lib/i18n/config";
 import type { ToolDefinition, ToolField } from "@/lib/tools/tools-data";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Select } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
+import { getToolExampleInputs } from "@/lib/tool-example-inputs";
 
 type ToolFormProps = Readonly<{
   tool: ToolDefinition;
@@ -42,6 +43,29 @@ function FieldControl({ field, locale }: Readonly<{ field: ToolField; locale: Lo
 
 export function ToolForm({ tool, locale, isGenerating, onGenerate, onClear }: ToolFormProps) {
   const copy = tool.translations[locale];
+  const formRef = useRef<HTMLFormElement>(null);
+  const [exampleStatus, setExampleStatus] = useState<"loaded" | "hasInput" | null>(null);
+  const example = getToolExampleInputs(tool, locale);
+  const isSpanish = locale === "es";
+
+  function loadExample() {
+    const form = formRef.current;
+    if (!form || !example) return;
+
+    // Do not replace any text or selections someone has already entered.
+    if (Array.from(new FormData(form).values()).some((value) => typeof value === "string" && value !== "")) {
+      setExampleStatus("hasInput");
+      return;
+    }
+
+    for (const [name, value] of Object.entries(example)) {
+      const field = form.elements.namedItem(name);
+      if (field instanceof HTMLInputElement || field instanceof HTMLTextAreaElement || field instanceof HTMLSelectElement) {
+        field.value = value;
+      }
+    }
+    setExampleStatus("loaded");
+  }
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -57,6 +81,7 @@ export function ToolForm({ tool, locale, isGenerating, onGenerate, onClear }: To
   }
 
   function handleReset() {
+    setExampleStatus(null);
     onClear();
   }
 
@@ -68,9 +93,25 @@ export function ToolForm({ tool, locale, isGenerating, onGenerate, onClear }: To
         <p className="mt-2 text-sm leading-6 text-slate-600">
           {locale === "es" ? "Completa los campos para crear tu documento." : "Complete the fields below to create your document."}
         </p>
+        {example ? (
+          <Button type="button" variant="secondary" onClick={loadExample} disabled={isGenerating} className="mt-4">
+            {isSpanish ? "Probar con un ejemplo" : "Try an example"}
+          </Button>
+        ) : null}
+        <p className="text-sm leading-6 text-slate-600 empty:mt-0 [&:not(:empty)]:mt-3" role="status">
+          {exampleStatus === "loaded"
+            ? isSpanish
+              ? "Ejemplo ficticio cargado. Puedes editar los campos y generar un borrador. No se envía nada."
+              : "Fictional example loaded. You can edit the fields and generate a draft. Nothing is sent."
+            : exampleStatus === "hasInput"
+              ? isSpanish
+                ? "Tu información sigue intacta. Para cargar un ejemplo, primero limpia el formulario."
+                : "Your information was not changed. Clear the form first to load an example."
+              : ""}
+        </p>
       </div>
 
-      <form className="mt-7 grid gap-5" onSubmit={handleSubmit} onReset={handleReset}>
+      <form ref={formRef} className="mt-7 grid gap-5" onSubmit={handleSubmit} onReset={handleReset}>
         {tool.fields.map((field) => {
           const copy = field.translations[locale];
 
